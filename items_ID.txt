@@ -48,7 +48,7 @@
 46	0000002E	画布（静物画）	畫布（靜物畫）	畫布（靜物畫）	painting (still life)
 47	0000002F	洁白的土（带泥）	帶泥的潔白土	帶泥的潔白土	muddy pure-white soil
 48	00000030	脚手架板	鐵鷹架板	鐵鷹架板	iron-scaffold plank
-49	00000031	漩涡眼镜		漩渦眼鏡	googly specs
+49	00000031	漩涡眼镜	漩渦眼鏡	漩渦眼鏡	googly specs
 50	00000032	海边的花的种子	海邊的花的種子	海邊的花的種子	seashore-flower seeds
 51	00000033	可爱的花的种子	可愛的花的種子	可愛的花的種子	cute-flower seeds
 52	00000034	椰子树的种子	椰子樹的種子	椰子樹的種子	palm seeds
@@ -56,8 +56,8 @@
 54	00000036				
 55	00000037	番茄的种子	番茄的種子	番茄的種子	tomato seeds
 56	00000038	豆子的种子	豆子的種子	豆子的種子	bean seeds
-57	00000039	墨镜		墨鏡	sunglasses
-58	0000003A	缎带		緞帶	ribbon
+57	00000039	墨镜	墨鏡	墨鏡	sunglasses
+58	0000003A	缎带	緞帶	緞帶	ribbon
 59	0000003B	小麦的种子	小麥的種子	小麥的種子	wheat seeds
 60	0000003C	马铃薯的种子	馬鈴薯的種子	馬鈴薯的種子	potato seeds
 61	0000003D	桃桃果	桃桃果	桃桃果	Pecha Berry
@@ -67,7 +67,7 @@
 65	00000041	利木果	利木果	利木果	Aspear Berry
 66	00000042				
 67	00000043	木子果	木子果	木子果	Lum Berry
-68	00000044	领结		領結	bow tie
+68	00000044	领结	領結	領結	bow tie
 69	00000045				
 70	00000046	桃桃种子	桃桃種子	桃桃種子	Pecha seeds
 71	00000047				
@@ -80,15 +80,15 @@
 78	0000004E	哞哞鲜奶咖啡	哞哞鮮奶咖啡	哞哞鮮奶咖啡	Moomoo Milk coffee
 79	0000004F	罗丝雷朵茶	羅絲雷朵茶	羅絲雷朵茶	Roserade Tea
 80	00000050	辣酱	辣醬	辣醬	Chili Sauce
-81	00000051	领口褶边		領口褶邊	jabot
-82	00000052	花冠（橙）		花冠（橙）	orange flower crown
-83	00000053	头顶叶子		頭頂葉子	head leaf
-84	00000054	皮卡丘发箍		皮卡丘髮箍	Pikachu headband
-85	00000055	仙子伊布缎带		仙子伊布緞帶	Sylveon ribbon
+81	00000051	领口褶边	領口褶邊	領口褶邊	jabot
+82	00000052	花冠（橙）	花冠（橙）	花冠（橙）	orange flower crown
+83	00000053	头顶叶子	頭頂葉子	頭頂葉子	head leaf
+84	00000054	皮卡丘发箍	皮卡丘髮箍	皮卡丘髮箍	Pikachu headband
+85	00000055	仙子伊布缎带	仙子伊布緞帶	仙子伊布緞帶	Sylveon ribbon
 86	00000056				
 87	00000057				
-88	00000058	火箭队帽子		火箭隊帽子	Team Rocket hat
-89	00000059	宝可梦中心帽子		寶可夢中心帽子	Pokémon Center hat
+88	00000058	火箭队帽子	火箭隊帽子	火箭隊帽子	Team Rocket hat
+89	00000059	宝可梦中心帽子	寶可夢中心帽子	寶可夢中心帽子	Pokémon Center hat
 90	0000005A	彩花炮	彩花炮	彩花炮	party popper
 91	0000005B	美味之水	美味之水	美味之水	Fresh Water
 92	0000005C	星星碎片	星星碎片	星星碎片	Star Piece
@@ -96,7 +96,7 @@
 94	0000005E	派对咖喱	派對咖哩	派對咖哩	party curry
 95	0000005F	叶子小窝套组	葉子小窩套組	葉子小窩套組	leaf den kit
 96	00000060	叶子小屋套组	葉子小屋套組	葉子小屋套組	leaf hut kit
-97	00000061	游客帽子		觀光客帽子	sightseer hat
+97	00000061	游客帽子	觀光客帽子	觀光客帽子	sightseer hat
 98	00000062				
 99	00000063	荒野的宝可梦中心套组	荒野的寶可夢中心套組	荒野的寶可夢中心套組	Wasteland Pokémon Center kit
 100	00000064	虹色之羽	虹色之羽	虹色之羽	Rainbow Feather
@@ -126,8 +126,8 @@
 124	0000007C	星星沙子	星星沙子	星星沙子	Stardust
 125	0000007D	稀有宝可金属碎片	稀有寶可金屬碎片	稀有寶可金屬碎片	rare Pokémetal fragment
 126	0000007E	纸	紙	紙	paper
-127	0000007F	回忆包包		回憶包包	familiar bag
-128	00000080	疗愈之羽		療癒之羽	healing wings
+127	0000007F	回忆包包	回憶包包	回憶包包	familiar bag
+128	00000080	疗愈之羽	療癒之羽	療癒之羽	healing wings
 129	00000081	神奇琴弦	神奇琴弦	神奇琴弦	strange strings
 130	00000082	铠甲碎片	鎧甲碎片	鎧甲碎片	armor fragment
 131	00000083	某人的日记3	某人的日記3	某人的日記3	someone’s journal #3
@@ -150,10 +150,10 @@
 148	00000094	某博士的日记1	某博士的日記1	某博士的日記1	Professor’s diary #1
 149	00000095	长成的豆子	長成的豆子	長成的豆子	ripe bean plant
 150	00000096	长成的番茄	長成的番茄	長成的番茄	ripe tomato plant
-151	00000097	黑色翅膀		黑色翅膀	black wings
+151	00000097	黑色翅膀	黑色翅膀	黑色翅膀	black wings
 152	00000098	长成的马铃薯	長成的馬鈴薯	長成的馬鈴薯	ripe potato plant
 153	00000099				
-154	0000009A	头饰		頭飾	bonnet
+154	0000009A	头饰	頭飾	頭飾	bonnet
 155	0000009B				
 156	0000009C	精致花篱的种子	雅致花籬的種子	雅致花籬的種子	stylish-hedge seeds
 157	0000009D	精致花篱的种子	雅致花籬的種子	雅致花籬的種子	stylish-hedge seeds
@@ -398,7 +398,7 @@
 396	0000018C	苹野面包	蘋野果麵包	蘋野果麵包	Leppa bread
 397	0000018D	蘑菇汉堡排	蘑菇漢堡排	蘑菇漢堡排	mushroom hamburger steak
 398	0000018E				
-399	0000018F	领带		領帶	necktie
+399	0000018F	领带	領帶	領帶	necktie
 400	00000190	派对餐盘	派對餐盤	派對餐盤	party platter
 401	00000191	房屋隔板（大）	房間隔板（大）	房間隔板（大）	house partition (big)
 402	00000192	枯萎的番茄	枯萎的番茄	枯萎的番茄	dry tomato plant
@@ -412,15 +412,15 @@
 410	0000019A	枯萎的莓莓树	枯萎的莓莓樹	枯萎的莓莓樹	dry Rawst tree
 411	0000019B	枯萎的利木树	枯萎的利木樹	枯萎的利木樹	dry Aspear tree
 412	0000019C	枯萎的木子树	枯萎的木子樹	枯萎的木子樹	dry Lum tree
-413	0000019D	皇冠		皇冠	crown
-414	0000019E	冠冕		頭冠	tiara
-415	0000019F	丝绸帽		絲綢帽	top hat
+413	0000019D	皇冠	皇冠	皇冠	crown
+414	0000019E	冠冕	頭冠	頭冠	tiara
+415	0000019F	丝绸帽	絲綢帽	絲綢帽	top hat
 416	000001A0	粗粗削岩	粗粗削岩	粗粗削岩	carved coarse rock
 417	000001A1	淡褐色削岩	淡褐色削岩	淡褐色削岩	carved light-brown rock
 418	000001A2	黄色削岩	黃色削岩	黃色削岩	carved yellow rock
 419	000001A3	红色削岩	紅色削岩	紅色削岩	carved red rock
 420	000001A4				
-421	000001A5	博士的发饰		博士的髮飾	professor’s headpiece
+421	000001A5	博士的发饰	博士的髮飾	博士的髮飾	professor’s headpiece
 422	000001A6	星星墙饰	星星壁飾	星星壁飾	star wall decoration
 423	000001A7	基拉祈台灯	基拉祈檯燈	基拉祈檯燈	Jirachi lamp
 424	000001A8	星星垫子	星星墊子	星星墊子	star mat
@@ -489,11 +489,11 @@
 487	000001E7				
 488	000001E8				
 489	000001E9				
-490	000001EA	苔痕鲜花		苔蘚花	mossflower
-491	000001EB	厨师匠心帽子		主廚專屬帽子	chef’s special hat
+490	000001EA	苔痕鲜花	苔蘚花	苔蘚花	mossflower
+491	000001EB	厨师匠心帽子	主廚專屬帽子	主廚專屬帽子	chef’s special hat
 492	000001EC				
 493	000001ED				
-494	000001EE	盛妆假发片		超華麗髮片	Dolloped-Up hairpiece
+494	000001EE	盛妆假发片	超華麗髮片	超華麗髮片	Dolloped-Up hairpiece
 495	000001EF	田地土	田地的土	田地的土	farm soil
 496	000001F0	西瓜苗	西瓜苗	西瓜苗	watermelon sprout
 497	000001F1	开花的西瓜	開花的西瓜	開花的西瓜	blooming watermelon plant
@@ -553,7 +553,7 @@
 551	00000227	南瓜提灯塔	南瓜提燈堆	南瓜提燈堆	pumpkin lantern tower
 552	00000228	朽木妖路灯	朽木妖路燈	朽木妖路燈	Trevenant streetlight
 553	00000229	幽灵烟雾	幽靈煙霧	幽靈煙霧	ghost smoke projector
-554	0000022A	带灯头盔		附燈頭盔	helmet with headlamp
+554	0000022A	带灯头盔	附燈頭盔	附燈頭盔	helmet with headlamp
 555	0000022B	糖果桶	糖果桶	糖果桶	candy bucket
 556	0000022C	特大桌子	特大桌子	特大桌子	huge table
 557	0000022D	迭失棺储物柜	死神棺置物櫃	死神棺置物櫃	Cofagrigus locker
@@ -569,30 +569,30 @@
 567	00000237	凹凹凹凸屋顶	凹凹凹凸屋頂	凹凹凹凸屋頂	wavy roof valley
 568	00000238	豪华凹凸屋顶装饰	豪華凹凸屋頂裝飾	豪華凹凸屋頂裝飾	fancy wavy roof decoration
 569	00000239	凹凸屋顶装饰	凹凸屋頂的裝飾	凹凸屋頂的裝飾	wavy roof decoration
-570	0000023A	白色礼物盒		白色禮物盒	white gift box
-571	0000023B	红色礼物盒		紅色禮物盒	red gift box
-572	0000023C	冰雪派对锅		冰雪派對鍋	snowflake party cooking pot
-573	0000023D	装饰树		裝飾樹	decorated tree
-574	0000023E	雪橇		雪橇	sleigh
-575	0000023F	闪亮遮阳棚		閃亮遮陽棚	festive awning
-576	00000240	袜子		襪子	stocking
-577	00000241	满满礼物		禮物堆	presents
-578	00000242	惊角鹿摆饰		驚角鹿擺飾	ornamental Stantler
-579	00000243	草叶缎带墙饰		草葉緞帶壁飾	festive wall decoration
-580	00000244	信使鸟钟		信使鳥鐘	Delibird clock
-581	00000245	自动点唱机		自動點唱機	jukebox
-582	00000246	特别佳肴		特別大餐	special platter
-583	00000247	倒计时烟花机		倒數煙火台	countdown fireworks launcher
-584	00000248	百变怪招牌		百變怪招牌	Ditto sign
-585	00000249	唱片机		唱片機	turntable
-586	0000024A	采样器		取樣機	sampler
-587	0000024B	小舞台		小舞台	tiny stage
+570	0000023A	白色礼物盒	白色禮物盒	白色禮物盒	white gift box
+571	0000023B	红色礼物盒	紅色禮物盒	紅色禮物盒	red gift box
+572	0000023C	冰雪派对锅	冰雪派對鍋	冰雪派對鍋	snowflake party cooking pot
+573	0000023D	装饰树	裝飾樹	裝飾樹	decorated tree
+574	0000023E	雪橇	雪橇	雪橇	sleigh
+575	0000023F	闪亮遮阳棚	閃亮遮陽棚	閃亮遮陽棚	festive awning
+576	00000240	袜子	襪子	襪子	stocking
+577	00000241	满满礼物	禮物堆	禮物堆	presents
+578	00000242	惊角鹿摆饰	驚角鹿擺飾	驚角鹿擺飾	ornamental Stantler
+579	00000243	草叶缎带墙饰	草葉緞帶壁飾	草葉緞帶壁飾	festive wall decoration
+580	00000244	信使鸟钟	信使鳥鐘	信使鳥鐘	Delibird clock
+581	00000245	自动点唱机	自動點唱機	自動點唱機	jukebox
+582	00000246	特别佳肴	特別大餐	特別大餐	special platter
+583	00000247	倒计时烟花机	倒數煙火台	倒數煙火台	countdown fireworks launcher
+584	00000248	百变怪招牌	百變怪招牌	百變怪招牌	Ditto sign
+585	00000249	唱片机	唱片機	唱片機	turntable
+586	0000024A	采样器	取樣機	取樣機	sampler
+587	0000024B	小舞台	小舞台	小舞台	tiny stage
 588	0000024C				
-589	0000024D	天花板聚光灯		天花板聚光燈	ceiling spotlight
-590	0000024E	泡沫发射器		泡泡發射器	bubble blaster
-591	0000024F	火焰发射器		火焰發射器	fire blaster
-592	00000250	彩纸发射器		紙花發射器	confetti blaster
-593	00000251	百变怪气球		百變怪氣球	Ditto balloon
+589	0000024D	天花板聚光灯	天花板聚光燈	天花板聚光燈	ceiling spotlight
+590	0000024E	泡沫发射器	泡泡發射器	泡泡發射器	bubble blaster
+591	0000024F	火焰发射器	火焰發射器	火焰發射器	fire blaster
+592	00000250	彩纸发射器	紙花發射器	紙花發射器	confetti blaster
+593	00000251	百变怪气球	百變怪氣球	百變怪氣球	Ditto balloon
 594	00000252	超市的招牌	超市的招牌	超市的招牌	supermarket sign
 595	00000253	礼品店的招牌	禮品店的招牌	禮品店的招牌	gift shop sign
 596	00000254	餐厅的招牌	餐廳的招牌	餐廳的招牌	restaurant sign
@@ -605,7 +605,7 @@
 603	0000025B	网	網子	網子	netting
 604	0000025C	吊挂招牌	吊掛招牌	吊掛招牌	hanging sign
 605	0000025D	无线输电杆	無線輸電桿	無線輸電桿	wireless power-transmitter post
-606	0000025E	六尾发箍		六尾髮箍	Vulpix headband
+606	0000025E	六尾发箍	六尾髮箍	六尾髮箍	Vulpix headband
 607	0000025F				
 608	00000260	切换式无线输电杆	切換式無線輸電桿	切換式無線輸電桿	wireless power-transmitter switch post
 609	00000261	汪洋门	汪洋門	汪洋門	ocean door
@@ -640,16 +640,16 @@
 638	0000027E	海报（野生）	海報（野生）	海報（野生）	wild poster
 639	0000027F	海报（惊涛）	海報（驚濤）	海報（驚濤）	raging sea poster
 640	00000280	海报（灼热）	海報（灼熱）	海報（灼熱）	roaring flame poster
-641	00000281	贴墙吧台		壁掛吧台	wall-mounted counter
-642	00000282	吧台椅		吧台椅子	counter stool
-643	00000283	蛋糕展示柜		蛋糕展示櫃	cake display case
-644	00000284	烘焙点心架		烘焙點心架	pastry display
-645	00000285	吊挂菜单立牌		吊掛菜單立牌	hanging menu board
-646	00000286	巧克力喷泉套组		巧克力噴泉套組	chocolate fountain
-647	00000287	松饼		鬆餅	pancakes
-648	00000288	卷卷耳芭菲		捲捲耳芭菲	Buneary parfait
-649	00000289	拿铁咖啡		拿鐵咖啡	café latte
-650	0000028A	咖啡机		咖啡機	coffee machine
+641	00000281	贴墙吧台	壁掛吧台	壁掛吧台	wall-mounted counter
+642	00000282	吧台椅	吧台椅子	吧台椅子	counter stool
+643	00000283	蛋糕展示柜	蛋糕展示櫃	蛋糕展示櫃	cake display case
+644	00000284	烘焙点心架	烘焙點心架	烘焙點心架	pastry display
+645	00000285	吊挂菜单立牌	吊掛菜單立牌	吊掛菜單立牌	hanging menu board
+646	00000286	巧克力喷泉套组	巧克力噴泉套組	巧克力噴泉套組	chocolate fountain
+647	00000287	松饼	鬆餅	鬆餅	pancakes
+648	00000288	卷卷耳芭菲	捲捲耳芭菲	捲捲耳芭菲	Buneary parfait
+649	00000289	拿铁咖啡	拿鐵咖啡	拿鐵咖啡	café latte
+650	0000028A	咖啡机	咖啡機	咖啡機	coffee machine
 651	0000028B	链条吊灯	鎖鏈吊燈	鎖鏈吊燈	chain lamp
 652	0000028C	壁挂绿植	壁掛綠植	壁掛綠植	wall plant
 653	0000028D	商店架子	商店的架子	商店的架子	shop shelf
@@ -682,10 +682,10 @@
 680	000002A8	海底的宝可梦中心	海底的寶可夢中心	海底的寶可夢中心	Basin Pokémon Center
 681	000002A9	白海狮钟塔	白海獅鐘塔	白海獅鐘塔	Dewgong clock tower
 682	000002AA	自行车店的招牌	自行車店的招牌	自行車店的招牌	cycle shop sign
-683	000002AB	派对蛋糕		派對蛋糕	party cake
+683	000002AB	派对蛋糕	派對蛋糕	派對蛋糕	party cake
 684	000002AC	箭头指示板（右）	箭頭指示板（右）	箭頭指示板（右）	arrow sign (right)
-685	000002AD	派对蛋糕		派對蛋糕	party cake
-686	000002AE	装饰心形甜点		裝飾心形甜點	decorated Sweet Heart
+685	000002AD	派对蛋糕	派對蛋糕	派對蛋糕	party cake
+686	000002AE	装饰心形甜点	裝飾心形甜點	裝飾心形甜點	decorated Sweet Heart
 687	000002AF	多彩光滑砖	多彩光滑磁磚	多彩光滑磁磚	vibrant glossy tiling
 688	000002B0	渐变墙（上）	漸層牆（上）	漸層牆（上）	gradient wall (upper)
 689	000002B1	渐变墙（下）	漸層牆（下）	漸層牆（下）	gradient wall (lower)
@@ -702,8 +702,8 @@
 700	000002BC	长方形砖	橫長方形磁磚	橫長方形磁磚	rectangle tiling
 701	000002BD	数码墙	數位牆	數位牆	digital wall
 702	000002BE	石墙裙	石線板	石線板	stone-accent wall
-703	000002BF	阿罗拉六尾发箍		阿羅拉六尾髮箍	Alolan Vulpix headband
-704	000002C0	杰尼龟包包		傑尼龜包包	Squirtle bag
+703	000002BF	阿罗拉六尾发箍	阿羅拉六尾髮箍	阿羅拉六尾髮箍	Alolan Vulpix headband
+704	000002C0	杰尼龟包包	傑尼龜包包	傑尼龜包包	Squirtle bag
 705	000002C1	蓝色岩石	藍色岩石	藍色岩石	blue rock
 706	000002C2	蓝色洞窟岩	藍色洞窟岩石	藍色洞窟岩石	blue cave rock
 707	000002C3	双色墙	雙色牆	雙色牆	two-tone wall
@@ -800,11 +800,11 @@
 798	0000031E	枯萎的小麦	枯萎的小麥	枯萎的小麥	dry wheat plant
 799	0000031F	枯萎的豆子	枯萎的豆子	枯萎的豆子	dry bean plant
 800	00000320	枯萎的马铃薯	枯萎的馬鈴薯	枯萎的馬鈴薯	dry potato plant
-801	00000321	大颚蚁包包		大顎蟻包包	Trapinch bag
-802	00000322	肯泰罗发箍		肯泰羅髮箍	Tauros headband
-803	00000323	赤红帽子		赤紅帽子	Red hat
-804	00000324	幼儿园小朋友帽子		幼稚園小朋友帽子	preschooler hat
-805	00000325	头顶毛巾		頭頂毛巾	head towel
+801	00000321	大颚蚁包包	大顎蟻包包	大顎蟻包包	Trapinch bag
+802	00000322	肯泰罗发箍	肯泰羅髮箍	肯泰羅髮箍	Tauros headband
+803	00000323	赤红帽子	赤紅帽子	赤紅帽子	Red hat
+804	00000324	幼儿园小朋友帽子	幼稚園小朋友帽子	幼稚園小朋友帽子	preschooler hat
+805	00000325	头顶毛巾	頭頂毛巾	頭頂毛巾	head towel
 806	00000326				
 807	00000327	开花的番茄	開花的番茄	開花的番茄	blooming tomato plant
 808	00000328	长成的番茄	長成的番茄	長成的番茄	ripe tomato plant
@@ -819,7 +819,7 @@
 817	00000331	小小麦	小小麥	小小麥	small wheat plant
 818	00000332	长成的小麦	長成的小麥	長成的小麥	ripe wheat
 819	00000333	发光蘑菇	發光蘑菇	發光蘑菇	glowing mushrooms
-820	00000334	甜点之家套组		甜點小家套組	confectionery house kit
+820	00000334	甜点之家套组	甜點小家套組	甜點小家套組	confectionery house kit
 821	00000335	海葡萄冰沙	海葡萄冰沙	海葡萄冰沙	sea grape smoothie
 822	00000336	苹野冰沙	蘋野冰沙	蘋野冰沙	Leppa smoothie
 823	00000337	火辣冰沙	火辣冰沙	火辣冰沙	red-hot smoothie
@@ -855,7 +855,7 @@
 853	00000355				
 854	00000356				
 855	00000357				
-856	00000358	服饰店套组		服飾店套組	fashion boutique kit
+856	00000358	服饰店套组	服飾店套組	服飾店套組	fashion boutique kit
 857	00000359	贝壳栏杆	貝殼欄杆	貝殼欄杆	seashell fencing
 858	0000035A	海洋桌子	大海桌子	大海桌子	marine table
 859	0000035B	海洋椅子	大海椅子	大海椅子	marine chair
@@ -864,12 +864,12 @@
 862	0000035E	海洋衣柜	大海衣櫃	大海衣櫃	marine closet
 863	0000035F	光滑砖	光滑磁磚	光滑磁磚	glossy tiling
 864	00000360	多彩光滑砖	多彩光滑磁磚	多彩光滑磁磚	vibrant glossy tiling
-865	00000361	诡异面具		詭異面具	mysterious mask
-866	00000362	假发帽		帶毛帽	three-strand cap
-867	00000363	百变怪眼罩		百變怪眼罩	Ditto eye mask
-868	00000364	理科男眼镜		理科眼鏡	scientist glasses
-869	00000365	度假风头顶眼镜		度假風頭頂眼鏡	decorative vacation glasses
-870	00000366	用餐围兜（精灵球）		圍兜兜（精靈球）	Poké Ball bib
+865	00000361	诡异面具	詭異面具	詭異面具	mysterious mask
+866	00000362	假发帽	帶毛帽	帶毛帽	three-strand cap
+867	00000363	百变怪眼罩	百變怪眼罩	百變怪眼罩	Ditto eye mask
+868	00000364	理科男眼镜	理科眼鏡	理科眼鏡	scientist glasses
+869	00000365	度假风头顶眼镜	度假風頭頂眼鏡	度假風頭頂眼鏡	decorative vacation glasses
+870	00000366	用餐围兜（精灵球）	圍兜兜（精靈球）	圍兜兜（精靈球）	Poké Ball bib
 871	00000367	苹野树苗	蘋野樹苗	蘋野樹苗	Leppa tree sapling
 872	00000368				
 873	00000369	桃桃树苗	桃桃樹苗	桃桃樹苗	Pecha tree sapling
@@ -924,7 +924,7 @@
 922	0000039A	枯萎的精致花篱	枯萎的雅致花籬	枯萎的雅致花籬	dry stylish hedge
 923	0000039B	枯萎的精致花篱	枯萎的雅致花籬	枯萎的雅致花籬	dry stylish hedge
 924	0000039C	枯萎的精致花篱	枯萎的雅致花籬	枯萎的雅致花籬	dry stylish hedge
-925	0000039D	名牌		名牌	name tag
+925	0000039D	名牌	名牌	名牌	name tag
 926	0000039E	多彩鳞纹砖	色彩繽紛鱗紋磚	色彩繽紛鱗紋磚	colorful fish-scale tiling
 927	0000039F	长方形砖	橫長方形磁磚	橫長方形磁磚	rectangle tiling
 928	000003A0	金属墙	金屬牆	金屬牆	metal wall
@@ -998,8 +998,8 @@
 996	000003E4	玻璃板（横放）	玻璃板（橫放）	玻璃板（橫放）	glass pane (horizontal)
 997	000003E5	带框玻璃（倾斜）	帶框玻璃（斜傾）	帶框玻璃（斜傾）	window pane (sloped)
 998	000003E6	玻璃板（倾斜）	玻璃板（斜傾）	玻璃板（斜傾）	glass pane (sloped)
-999	000003E7	派对眼镜		派對眼鏡	party glasses
-1000	000003E8	索财灵钱包		索財靈錢包	Gimmighoul wallet
+999	000003E7	派对眼镜	派對眼鏡	派對眼鏡	party glasses
+1000	000003E8	索财灵钱包	索財靈錢包	索財靈錢包	Gimmighoul wallet
 1001	000003E9	普通土	普通的土	普通的土	ordinary soil
 1002	000003EA	草原草皮	草原的草皮	草原的草皮	field grass
 1003	000003EB				
@@ -1011,13 +1011,13 @@
 1009	000003F1	黑色岩石	黑色岩石	黑色岩石	black rock
 1010	000003F2	普通沙子	普通的沙子	普通的沙子	ordinary sand
 1011	000003F3				
-1012	000003F4	呼吸管		呼吸管	snorkel mask
+1012	000003F4	呼吸管	呼吸管	呼吸管	snorkel mask
 1013	000003F5	红色岩石	紅色岩石	紅色岩石	red rock
-1014	000003F6	头部圆环		頭部圓環	crescent headpiece
-1015	000003F7	替身包包		替身包包	substitute-doll bag
-1016	000003F8	挂脖奖牌		頸掛獎牌	medal
+1014	000003F6	头部圆环	頭部圓環	頭部圓環	crescent headpiece
+1015	000003F7	替身包包	替身包包	替身包包	substitute-doll bag
+1016	000003F8	挂脖奖牌	頸掛獎牌	頸掛獎牌	medal
 1017	000003F9	温泉	溫泉	溫泉	hot-spring water
-1018	000003FA	附卡套ID卡		附卡套ID卡	ID card with lanyard
+1018	000003FA	附卡套ID卡	附卡套ID卡	附卡套ID卡	ID card with lanyard
 1019	000003FB	火山灰	火山灰	火山灰	volcanic ash
 1020	000003FC				
 1021	000003FD	干旱的普通土	乾涸的普通土	乾涸的普通土	barren ordinary soil
@@ -1027,7 +1027,7 @@
 1025	00000401	淡褐色岩石	淡褐色岩石	淡褐色岩石	light brown rock
 1026	00000402	红色崖岩	紅色崖岩	紅色崖岩	red cliff rock
 1027	00000403	黑色崖岩	黑色崖岩	黑色崖岩	black cliff rock
-1028	00000404	无度数装饰眼镜		平光眼鏡	fake glasses
+1028	00000404	无度数装饰眼镜	平光眼鏡	平光眼鏡	fake glasses
 1029	00000405	时髦墙（下）	時尚牆（下）	時尚牆（下）	stylish wall (lower)
 1030	00000406	时髦墙（中）	時尚牆（中）	時尚牆（中）	stylish wall (middle)
 1031	00000407	时髦墙（上）	時尚牆（上）	時尚牆（上）	stylish wall (upper)
@@ -1044,7 +1044,7 @@
 1042	00000412	木墙	木牆	木牆	wooden wall
 1043	00000413	生锈墙壁	生鏽的牆	生鏽的牆	rusted wall
 1044	00000414	时髦石地板	時尚石頭地磚	時尚石頭地磚	stylish stone flooring
-1045	00000415	火箭队包包		火箭隊包包	Team Rocket bag
+1045	00000415	火箭队包包	火箭隊包包	火箭隊包包	Team Rocket bag
 1046	00000416	木地板	木地板	木地板	wooden flooring
 1047	00000417	田地土	田地的土	田地的土	farm soil
 1048	00000418	田地土	田地的土	田地的土	farm soil
@@ -1062,7 +1062,7 @@
 1060	00000424	鳞纹砖	鱗紋磚	鱗紋磚	fish-scale tiling
 1061	00000425	石砌墙	石砌的牆	石砌的牆	cobblestone wall
 1062	00000426	榻榻米	榻榻米	榻榻米	tatami mat
-1063	00000427	回忆帽子1		回憶帽子1	familiar hat #1
+1063	00000427	回忆帽子1	回憶帽子1	回憶帽子1	familiar hat #1
 1064	00000428	破损的马赛克砖	破損的馬賽克磁磚	破損的馬賽克磁磚	damaged mosaic tiling
 1065	00000429	破损的石头地板	破損的石頭地板	破損的石頭地板	damaged stone flooring
 1066	0000042A	破损的方形砖	破損的方形磁磚	破損的方形磁磚	damaged square tiling
@@ -1182,7 +1182,7 @@
 1180	0000049C	空岛的沙子	空島的沙子	空島的沙子	skyland sand
 1181	0000049D	六角形地板	六角形地板	六角形地板	hexagonal flooring
 1182	0000049E	废料块	廢料塊	廢料塊	scrap cube
-1183	0000049F	回忆帽子2		回憶帽子2	familiar hat #2
+1183	0000049F	回忆帽子2	回憶帽子2	回憶帽子2	familiar hat #2
 1184	000004A0	木纹绵绵柱	木紋綿綿柱	木紋綿綿柱	puffy-tree pillar
 1185	000004A1	草皮地板	草皮地板	草皮地板	grass flooring
 1186	000004A2	毛毡垫子	毛氈墊子	毛氈墊子	felt mat
@@ -1217,36 +1217,36 @@
 1215	000004BF	可爱的花	可愛的花	可愛的花	cute flowers
 1216	000004C0	贝壳	貝殼	貝殼	seashell
 1217	000004C1	海玻璃碎片	海玻璃碎片	海玻璃碎片	sea glass fragments
-1218	000004C2	缎带（格纹）		緞帶（格紋）	checkered ribbon
+1218	000004C2	缎带（格纹）	緞帶（格紋）	緞帶（格紋）	checkered ribbon
 1219	000004C3	成熟的红萝卜的叶子	成熟紅蘿蔔的葉子	成熟紅蘿蔔的葉子	fresh carrot stem
 1220	000004C4	漂流木	漂流木	漂流木	driftwood
 1221	000004C5	浮萍	浮萍	浮萍	duckweed
 1222	000004C6	浮萍的花	浮萍的花	浮萍的花	flowering duckweed
 1223	000004C7				
-1224	000004C8	缎带（条纹）		緞帶（條紋）	striped ribbon
-1225	000004C9	领结（圆点）		領結（圓點）	dotted bow tie
-1226	000004CA	领口褶边（格纹）		領口褶邊（格紋）	checkered jabot
+1224	000004C8	缎带（条纹）	緞帶（條紋）	緞帶（條紋）	striped ribbon
+1225	000004C9	领结（圆点）	領結（圓點）	領結（圓點）	dotted bow tie
+1226	000004CA	领口褶边（格纹）	領口褶邊（格紋）	領口褶邊（格紋）	checkered jabot
 1227	000004CB				
-1228	000004CC	花冠（蓝）		花冠（藍）	blue flower crown
+1228	000004CC	花冠（蓝）	花冠（藍）	花冠（藍）	blue flower crown
 1229	000004CD	三角树	三角樹	三角樹	pointy tree
 1230	000004CE	小三角树	小三角樹	小三角樹	small pointy tree
 1231	000004CF	三角树的树桩	三角樹的樹樁	三角樹的樹樁	pointy tree stump
 1232	000004D0	枯萎的三角树	枯萎的三角樹	枯萎的三角樹	dry pointy tree
-1233	000004D1	花冠（红）		花冠（紅）	red flower crown
-1234	000004D2	花冠（紫）		花冠（紫）	purple flower crown
+1233	000004D1	花冠（红）	花冠（紅）	花冠（紅）	red flower crown
+1234	000004D2	花冠（紫）	花冠（紫）	花冠（紫）	purple flower crown
 1235	000004D3	大椰子树	大椰子樹	大椰子樹	large palm tree
 1236	000004D4	小椰子树	小椰子樹	小椰子樹	small palm tree
 1237	000004D5	椰子树的树桩	椰子樹的樹樁	椰子樹的樹樁	palm tree stump
 1238	000004D6	苹野树	蘋野樹	蘋野樹	Leppa tree
 1239	000004D7				
 1240	000004D8	苹野树的树桩	蘋野樹的樹樁	蘋野樹的樹樁	Leppa tree stump
-1241	000004D9	花冠		花冠	flower crown
+1241	000004D9	花冠	花冠	花冠	flower crown
 1242	000004DA	枯萎的苹野树	枯萎的蘋野樹	枯萎的蘋野樹	dry Leppa tree
 1243	000004DB	浅绿色嫩草	淺綠色的嫩草	淺綠色的嫩草	yellow-green shoots
 1244	000004DC	深绿色嫩草	深綠色的嫩草	深綠色的嫩草	verdant shoots
 1245	000004DD	蓝绿色嫩草	藍綠色的嫩草	藍綠色的嫩草	blue-green shoots
-1246	000004DE	头饰（格纹）		頭飾（格紋）	checkered bonnet
-1247	000004DF	领带（条纹）		領帶（條紋）	striped necktie
+1246	000004DE	头饰（格纹）	頭飾（格紋）	頭飾（格紋）	checkered bonnet
+1247	000004DF	领带（条纹）	領帶（條紋）	領帶（條紋）	striped necktie
 1248	000004E0				
 1249	000004E1	白线道路（竖线）	白線道路（直）	白線道路（直）	marked road (vertical)
 1250	000004E2	破旧的木材	破破爛爛的木材	破破爛爛的木材	worn lumber
@@ -1264,17 +1264,17 @@
 1262	000004EE	墨海马喷泉	墨海馬噴水池	墨海馬噴水池	Horsea fountain
 1263	000004EF	晴雨飘浮泡泡	晴雨飄浮泡泡	晴雨飄浮泡泡	Castform weather charm
 1264	000004F0				
-1265	000004F1	丝绸帽（条纹）		絲綢帽（條紋）	striped top hat
+1265	000004F1	丝绸帽（条纹）	絲綢帽（條紋）	絲綢帽（條紋）	striped top hat
 1266	000004F2				
 1267	000004F3				
 1268	000004F4				
 1269	000004F5				
 1270	000004F6	皮皮玩偶	皮皮玩偶	皮皮玩偶	Clefairy doll
 1271	000004F7	风车	風車	風車	pinwheels
-1272	000004F8	圆木跷跷板		圓木蹺蹺板	log seesaw
-1273	000004F9	果然翁眼罩		果然翁眼罩	Wobbuffet eye mask
+1272	000004F8	圆木跷跷板	圓木蹺蹺板	圓木蹺蹺板	log seesaw
+1273	000004F9	果然翁眼罩	果然翁眼罩	果然翁眼罩	Wobbuffet eye mask
 1274	000004FA	积木	積木	積木	toy blocks
-1275	000004FB	用餐围兜（百变怪）		圍兜兜（百變怪）	Ditto bib
+1275	000004FB	用餐围兜（百变怪）	圍兜兜（百變怪）	圍兜兜（百變怪）	Ditto bib
 1276	000004FC	双臂路灯	雙臂路燈	雙臂路燈	double streetlight
 1277	000004FD				
 1278	000004FE	火炬	火炬	火炬	torch
@@ -1315,8 +1315,8 @@
 1313	00000521				
 1314	00000522				
 1315	00000523				
-1316	00000524	金金皇冠		金金皇冠	golden crown
-1317	00000525	金金冠冕		金金頭冠	golden tiara
+1316	00000524	金金皇冠	金金皇冠	金金皇冠	golden crown
+1317	00000525	金金冠冕	金金頭冠	金金頭冠	golden tiara
 1318	00000526				
 1319	00000527				
 1320	00000528	怪力岩	怪力岩	怪力岩	strength rock
@@ -1650,7 +1650,7 @@
 1648	00000670	工业风椅子	工業風椅子	工業風椅子	industrial chair
 1649	00000671	工业风长椅	工業風長椅	工業風長椅	industrial bench
 1650	00000672	工业风桌子	工業風桌子	工業風桌子	industrial desk
-1651	00000673	工业风架子		工業風櫃子	industrial shelf
+1651	00000673	工业风架子	工業風櫃子	工業風櫃子	industrial shelf
 1652	00000674	新潮床铺	新潮床鋪	新潮床鋪	pop art bed
 1653	00000675	新潮椅子	新潮椅子	新潮椅子	pop art chair
 1654	00000676	新潮沙发	新潮沙發	新潮沙發	pop art sofa
@@ -1792,7 +1792,7 @@
 1790	000006FE	大排风扇	大型排風扇	大型排風扇	large ventilation fan
 1791	000006FF	可连结式三角锥	可連結式三角錐	可連結式三角錐	traffic cone
 1792	00000700	铁管堆	鐵管堆	鐵管堆	iron pipes
-1793	00000701	栖息地提示1		棲息地提示1	Habitat Hint #1
+1793	00000701	栖息地提示1	棲息地提示1	棲息地提示1	Habitat Hint #1
 1794	00000702	壁挂屏幕	壁掛螢幕	壁掛螢幕	wall monitor
 1795	00000703	时髦凳子	時尚凳子	時尚凳子	stylish stool
 1796	00000704	笔筒	筆筒	筆筒	pencil holder
@@ -1802,7 +1802,7 @@
 1800	00000708	出水口	出水口	出水口	hot-spring spout
 1801	00000709	废纸	廢紙	廢紙	wastepaper
 1802	0000070A	CD播放器	CD播放器	CD播放器	CD player
-1803	0000070B	栖息地提示1		棲息地提示1	Habitat Hint #1
+1803	0000070B	栖息地提示1	棲息地提示1	棲息地提示1	Habitat Hint #1
 1804	0000070C	藤编地垫	藤編地墊	藤編地墊	rattan rug
 1805	0000070D	松软垫子	鬆軟軟墊子	鬆軟軟墊子	soft mat
 1806	0000070E	蕾丝垫子	蕾絲墊子	蕾絲墊子	lace rug
@@ -1820,7 +1820,7 @@
 1818	0000071A				
 1819	0000071B	比萨	披薩	披薩	pizza
 1820	0000071C	炸薯饼	炸薯餅	炸薯餅	fried potatoes
-1821	0000071D	栖息地提示1		棲息地提示1	Habitat Hint #1
+1821	0000071D	栖息地提示1	棲息地提示1	棲息地提示1	Habitat Hint #1
 1822	0000071E	苹野种子	蘋野種子	蘋野種子	Leppa seeds
 1823	0000071F				
 1824	00000720				
@@ -1846,7 +1846,7 @@
 1844	00000734	卷帘门	捲門	捲門	shutter
 1845	00000735	读卡机	讀卡機	讀卡機	card reader
 1846	00000736	咖喱饭	咖哩飯	咖哩飯	curry and rice
-1847	00000737	淡彩爱心花纹		粉彩愛心花紋	pastel heart print
+1847	00000737	淡彩爱心花纹	粉彩愛心花紋	粉彩愛心花紋	pastel heart print
 1848	00000738	切换式无线输电箱	切換式無線輸電箱	切換式無線輸電箱	wireless power-transmitter switch
 1849	00000739	迷你发电机	迷你發電機	迷你發電機	mini generator
 1850	0000073A	发射筒	發射筒	發射筒	cannon
@@ -1951,7 +1951,7 @@
 1949	0000079D	谜之石板	謎之石板	謎之石板	mysterious slate
 1950	0000079E	谜之石板	謎之石板	謎之石板	mysterious slate
 1951	0000079F	谜之石板	謎之石板	謎之石板	mysterious slate
-1952	000007A0	爱心花纹		愛心花紋	heart print
+1952	000007A0	爱心花纹	愛心花紋	愛心花紋	heart print
 1953	000007A1	铁管（横放）	鐵管（橫放）	鐵管（橫放）	iron pipe (horizontal)
 1954	000007A2	铁管（下弯）	鐵管（下彎）	鐵管（下彎）	iron pipe (downward curve)
 1955	000007A3	铁管（直立十字）	鐵管（直立十字）	鐵管（直立十字）	iron pipe (vertical cross)
@@ -1963,10 +1963,10 @@
 1961	000007A9	铁管（横弯）	鐵管（橫彎）	鐵管（橫彎）	iron pipe (horizontal curve)
 1962	000007AA	铁管（横放丁字）	鐵管（橫放T字）	鐵管（橫放T字）	iron pipe (horizontal T)
 1963	000007AB	铁管（横放十字）	鐵管（橫放十字）	鐵管（橫放十字）	iron pipe (horizontal cross)
-1964	000007AC	火箭队花纹		火箭隊花紋	Team Rocket print
-1965	000007AD	方形百变怪花纹		方形百變怪花紋	square Ditto print
-1966	000007AE	童话天空花纹		夢幻天空花紋	fairy-tale sky print
-1967	000007AF	酷豹花纹		酷豹花紋	Liepard print
+1964	000007AC	火箭队花纹	火箭隊花紋	火箭隊花紋	Team Rocket print
+1965	000007AD	方形百变怪花纹	方形百變怪花紋	方形百變怪花紋	square Ditto print
+1966	000007AE	童话天空花纹	夢幻天空花紋	夢幻天空花紋	fairy-tale sky print
+1967	000007AF	酷豹花纹	酷豹花紋	酷豹花紋	Liepard print
 1968	000007B0	屋瓦装饰	屋瓦的裝飾	屋瓦的裝飾	tiled roof decoration
 1969	000007B1	水平屋瓦	水平屋瓦	水平屋瓦	flat tiled roof
 1970	000007B2	鲤鱼王屋瓦	鯉魚王屋瓦	鯉魚王屋瓦	Magikarp decoration
@@ -1983,7 +1983,7 @@
 1981	000007BD	斜斜棚顶	斜斜棚頂	斜斜棚頂	sloped tent roof
 1982	000007BE	凸凸棚顶	凸凸棚頂	凸凸棚頂	tent hipped roof
 1983	000007BF	凹凹棚顶	凹凹棚頂	凹凹棚頂	tent roof valley
-1984	000007C0	糖饰花纹		糖飾花紋	Sweets print
+1984	000007C0	糖饰花纹	糖飾花紋	糖飾花紋	Sweets print
 1985	000007C1	圆木椅子	圓木椅子	圓木椅子	log chair
 1986	000007C2	围边砖块（笔直）	圍邊磚塊（筆直）	圍邊磚塊（筆直）	brick border (line)
 1987	000007C3	围边砖块（迷你）	圍邊磚塊（迷你）	圍邊磚塊（迷你）	brick border (single)
@@ -1992,7 +1992,7 @@
 1990	000007C6	星星沙子	星星沙子	星星沙子	Stardust
 1991	000007C7				
 1992	000007C8				
-1993	000007C9	装饰香甜吐司		裝飾甜吐司	sweet decorated toast
+1993	000007C9	装饰香甜吐司	裝飾甜吐司	裝飾甜吐司	sweet decorated toast
 1994	000007CA				
 1995	000007CB	脏脏的报纸	髒髒的報紙	髒髒的報紙	grubby newspaper
 1996	000007CC	脏脏的书	髒髒的書	髒髒的書	grubby book
@@ -2001,7 +2001,7 @@
 1999	000007CF	脏脏的论文	髒髒的論文	髒髒的論文	grubby papers
 2000	000007D0	脏脏的平板电脑	髒髒的平板電腦	髒髒的平板電腦	grubby tablet
 2001	000007D1	脏脏的手机	髒髒的行動電話	髒髒的行動電話	grubby cell phone
-2002	000007D2	图图犬牌果酱		圖圖犬牌果醬	Smearguru’s signature jam
+2002	000007D2	图图犬牌果酱	圖圖犬牌果醬	圖圖犬牌果醬	Smearguru’s signature jam
 2003	000007D3	水平凹凸屋顶	水平凹凸屋頂	水平凹凸屋頂	flat wavy roof
 2004	000007D4	呆呆兽地垫	呆呆獸地墊	呆呆獸地墊	Slowpoke rug
 2005	000007D5	喷火龙地垫	噴火龍地墊	噴火龍地墊	Charizard rug
@@ -2109,17 +2109,17 @@
 2107	0000083B	滑轮	滑輪	滑輪	pulley
 2108	0000083C	钢丝	鋼絲	鋼絲	wire
 2109	0000083D	玩沙套组	玩沙套組	玩沙套組	sand toys
-2110	0000083E	无人机		空拍機	drone
-2111	0000083F	拍摄舞台B		拍攝舞台Ｂ	snapshot stage B
+2110	0000083E	无人机	空拍機	空拍機	drone
+2111	0000083F	拍摄舞台B	拍攝舞台Ｂ	拍攝舞台Ｂ	snapshot stage B
 2112	00000840	金属碎片	金屬碎片	金屬碎片	metal fragments
 2113	00000841	冷却的热热岩	冷卻的熱熱岩	冷卻的熱熱岩	cooled molten rock
 2114	00000842	拱形护栏（叶纹）	拱形護欄（葉紋）	拱形護欄（葉紋）	arched barrier (leaf pattern)
 2115	00000843				
 2116	00000844				
 2117	00000845				
-2118	00000846	甜点床		甜點床鋪	sweet bed
-2119	00000847	甜点沙发		甜點沙發	sweet sofa
-2120	00000848	甜点灯		甜點燈	sweet light
+2118	00000846	甜点床	甜點床鋪	甜點床鋪	sweet bed
+2119	00000847	甜点沙发	甜點沙發	甜點沙發	sweet sofa
+2120	00000848	甜点灯	甜點燈	甜點燈	sweet light
 2121	00000849				
 2122	0000084A	熔岩	熔岩	熔岩	lava
 2123	0000084B	烂烂的树果	爛爛的樹果	爛爛的樹果	bruised berry
@@ -2149,11 +2149,11 @@
 2147	00000863	海报（惊涛）	海報（驚濤）	海報（驚濤）	raging sea poster
 2148	00000864	海报（灼热）	海報（灼熱）	海報（灼熱）	roaring flame poster
 2149	00000865	泡泡机	泡泡機	泡泡機	bubble machine
-2150	00000866	火狐狸的礼物		火狐狸的禮物	Fennekin’s gift
-2151	00000867	长尾火狐的礼物		長尾火狐的禮物	Braixen’s gift
-2152	00000868	妖火红狐的礼物		妖火紅狐的禮物	Delphox’s gift
-2153	00000869	甜点凳子		甜點凳子	sweet seat
-2154	0000086A	甜点桌子		甜點桌子	sweet table
+2150	00000866	火狐狸的礼物	火狐狸的禮物	火狐狸的禮物	Fennekin’s gift
+2151	00000867	长尾火狐的礼物	長尾火狐的禮物	長尾火狐的禮物	Braixen’s gift
+2152	00000868	妖火红狐的礼物	妖火紅狐的禮物	妖火紅狐的禮物	Delphox’s gift
+2153	00000869	甜点凳子	甜點凳子	甜點凳子	sweet seat
+2154	0000086A	甜点桌子	甜點桌子	甜點桌子	sweet table
 2155	0000086B	沙丘	沙丘	沙丘	sandpile
 2156	0000086C	贝壳坐垫	貝殼坐墊	貝殼坐墊	seashell seat
 2157	0000086D	渐变墙的材料单套组	漸層牆的材料單套組	漸層牆的材料單套組	gradient wall recipe set
@@ -2196,7 +2196,7 @@
 2194	00000892	调查队队员B的笔记1	調查隊隊員B的筆記1	調查隊隊員B的筆記1	Survey Notes #1 (Team Member B)
 2195	00000893	调查队队员B的笔记2	調查隊隊員B的筆記2	調查隊隊員B的筆記2	Survey Notes #2 (Team Member B)
 2196	00000894	《月刊宇宙》问卷调查结果	《月刊宇宙》問卷調查結果	《月刊宇宙》問卷調查結果	Galaxy Monthly (Survey Results)
-2197	00000895	特大壁挂屏幕		特大壁掛螢幕	huge wall monitor
+2197	00000895	特大壁挂屏幕	特大壁掛螢幕	特大壁掛螢幕	huge wall monitor
 2198	00000896				
 2199	00000897	基拉祈的礼物	基拉祈的禮物	基拉祈的禮物	Jirachi’s gift
 2200	00000898	大舌贝的礼物	大舌貝的禮物	大舌貝的禮物	Shellder’s gift
@@ -2260,24 +2260,24 @@
 2258	000008D2	胆小虫的礼物	膽小蟲的禮物	膽小蟲的禮物	Wimpod’s gift
 2259	000008D3	具甲武者的礼物	具甲武者的禮物	具甲武者的禮物	Golisopod’s gift
 2260	000008D4	啪嚓海胆的礼物	啪嚓海膽的禮物	啪嚓海膽的禮物	Pincurchin’s gift
-2261	000008D5	绵绵泡芙的礼物		綿綿泡芙的禮物	Swirlix’s gift
-2262	000008D6	胖甜妮的礼物		胖甜妮的禮物	Slurpuff’s gift
-2263	000008D7	绿毛虫的礼物		綠毛蟲的禮物	Caterpie’s gift
-2264	000008D8	铁甲蛹的礼物		鐵甲蛹的禮物	Metapod’s gift
-2265	000008D9	巴大蝶的礼物		巴大蝶的禮物	Butterfree’s gift
-2266	000008DA	嘟嘟的礼物		嘟嘟的禮物	Doduo’s gift
-2267	000008DB	嘟嘟利的礼物		嘟嘟利的禮物	Dodrio’s gift
-2268	000008DC	布鲁的礼物		布魯的禮物	Snubbull’s gift
-2269	000008DD	布鲁皇的礼物		布魯皇的禮物	Granbull’s gift
-2270	000008DE	向尾喵的礼物		向尾喵的禮物	Skitty’s gift
-2271	000008DF	优雅猫的礼物		優雅貓的禮物	Delcatty’s gift
-2272	000008E0	草苗龟的礼物		草苗龜的禮物	Turtwig’s gift
-2273	000008E1	树林龟的礼物		樹林龜的禮物	Grotle’s gift
-2274	000008E2	土台龟的礼物		土台龜的禮物	Torterra’s gift
-2275	000008E3	克雷色利亚的礼物		克雷色利亞的禮物	Cresselia’s gift
-2276	000008E4	百合根娃娃的礼物		百合根娃娃的禮物	Petilil’s gift
-2277	000008E5	裙儿小姐的礼物		裙兒小姐的禮物	Lilligant’s gift
-2278	000008E6	小仙奶的礼物		小仙奶的禮物	Milcery’s gift
+2261	000008D5	绵绵泡芙的礼物	綿綿泡芙的禮物	綿綿泡芙的禮物	Swirlix’s gift
+2262	000008D6	胖甜妮的礼物	胖甜妮的禮物	胖甜妮的禮物	Slurpuff’s gift
+2263	000008D7	绿毛虫的礼物	綠毛蟲的禮物	綠毛蟲的禮物	Caterpie’s gift
+2264	000008D8	铁甲蛹的礼物	鐵甲蛹的禮物	鐵甲蛹的禮物	Metapod’s gift
+2265	000008D9	巴大蝶的礼物	巴大蝶的禮物	巴大蝶的禮物	Butterfree’s gift
+2266	000008DA	嘟嘟的礼物	嘟嘟的禮物	嘟嘟的禮物	Doduo’s gift
+2267	000008DB	嘟嘟利的礼物	嘟嘟利的禮物	嘟嘟利的禮物	Dodrio’s gift
+2268	000008DC	布鲁的礼物	布魯的禮物	布魯的禮物	Snubbull’s gift
+2269	000008DD	布鲁皇的礼物	布魯皇的禮物	布魯皇的禮物	Granbull’s gift
+2270	000008DE	向尾喵的礼物	向尾喵的禮物	向尾喵的禮物	Skitty’s gift
+2271	000008DF	优雅猫的礼物	優雅貓的禮物	優雅貓的禮物	Delcatty’s gift
+2272	000008E0	草苗龟的礼物	草苗龜的禮物	草苗龜的禮物	Turtwig’s gift
+2273	000008E1	树林龟的礼物	樹林龜的禮物	樹林龜的禮物	Grotle’s gift
+2274	000008E2	土台龟的礼物	土台龜的禮物	土台龜的禮物	Torterra’s gift
+2275	000008E3	克雷色利亚的礼物	克雷色利亞的禮物	克雷色利亞的禮物	Cresselia’s gift
+2276	000008E4	百合根娃娃的礼物	百合根娃娃的禮物	百合根娃娃的禮物	Petilil’s gift
+2277	000008E5	裙儿小姐的礼物	裙兒小姐的禮物	裙兒小姐的禮物	Lilligant’s gift
+2278	000008E6	小仙奶的礼物	小仙奶的禮物	小仙奶的禮物	Milcery’s gift
 2279	000008E7	♪海	♪海	♪海	♪ The Sea
 2280	000008E8	♪桔梗市	♪桔梗市	♪桔梗市	♪ Violet City
 2281	000008E9	♪潜水	♪潛水	♪潛水	♪ Dive
@@ -2288,8 +2288,8 @@
 2286	000008EE	♪溯传镇	♪溯傳鎮	♪溯傳鎮	♪ Stow-on-Side
 2287	000008EF	♪玻瓶市	♪玻瓶市	♪玻瓶市	♪ Cascarrafa
 2288	000008F0	♪旅馆Z	♪旅館Z	♪旅館Z	♪ Hotel Z
-2289	000008F1	竖长壁挂屏幕		縱長壁掛螢幕	tall wall monitor
-2290	000008F2	试衣间		試衣間	fitting room
+2289	000008F1	竖长壁挂屏幕	縱長壁掛螢幕	縱長壁掛螢幕	tall wall monitor
+2290	000008F2	试衣间	試衣間	試衣間	fitting room
 2291	000008F3	变身百变怪花纹	變身百變怪花紋	變身百變怪花紋	Ditto transform print
 2292	000008F4	时髦墙	時尚牆	時尚牆	stylish wall
 2293	000008F5	古董墙	古董牆	古董牆	antique wall
@@ -2338,17 +2338,17 @@
 2336	00000920	捕网球摆件	捕網球擺飾	捕網球擺飾	decorative Net Ball
 2337	00000921	诱饵球摆件	誘餌球擺飾	誘餌球擺飾	decorative Lure Ball
 2338	00000922	蓝色削岩	藍色削岩	藍色削岩	carved blue rock
-2339	00000923	饰品台子		飾品台	accessory display
+2339	00000923	饰品台子	飾品台	飾品台	accessory display
 2340	00000924	苹野果	蘋野果	蘋野果	Leppa Berry
 2341	00000925				
-2342	00000926	特大壁挂屏幕		特大壁掛螢幕	huge wall monitor
-2343	00000927	竖长壁挂屏幕		縱長壁掛螢幕	tall wall monitor
-2344	00000928	试衣间		試衣間	fitting room
-2345	00000929	饰品台子		飾品台	accessory display
-2346	0000092A	挂衣架		掛衣架	clothing rack
-2347	0000092B	壁挂架		壁掛架	wall-mounted shelf
-2348	0000092C	摄影灯（三脚架）		攝影燈（燈腳）	studio light (tripod)
-2349	0000092D	摄影灯（立柱）		攝影燈（支柱）	studio light (pole)
+2342	00000926	特大壁挂屏幕	特大壁掛螢幕	特大壁掛螢幕	huge wall monitor
+2343	00000927	竖长壁挂屏幕	縱長壁掛螢幕	縱長壁掛螢幕	tall wall monitor
+2344	00000928	试衣间	試衣間	試衣間	fitting room
+2345	00000929	饰品台子	飾品台	飾品台	accessory display
+2346	0000092A	挂衣架	掛衣架	掛衣架	clothing rack
+2347	0000092B	壁挂架	壁掛架	壁掛架	wall-mounted shelf
+2348	0000092C	摄影灯（三脚架）	攝影燈（燈腳）	攝影燈（燈腳）	studio light (tripod)
+2349	0000092D	摄影灯（立柱）	攝影燈（支柱）	攝影燈（支柱）	studio light (pole)
 2350	0000092E	木头柱的材料单套组	木頭柱的材料單套組	木頭柱的材料單套組	wooden pillar recipe set
 2351	0000092F	砖块墙的材料单套组	磚塊牆的材料單套組	磚塊牆的材料單套組	brick wall recipe set
 2352	00000930	石柱的材料单套组	石柱的材料單套組	石柱的材料單套組	stone pillar recipe set
@@ -2388,17 +2388,17 @@
 2386	00000952	金属壁纸的材料单套组	金屬壁紙的材料單套組	金屬壁紙的材料單套組	metallic wallpaper recipe set
 2387	00000953	摩登壁纸的材料单套组	摩登壁紙的材料單套組	摩登壁紙的材料單套組	modern wallpaper recipe set
 2388	00000954	白线道路的材料单套组	白線道路的材料單套組	白線道路的材料單套組	marked road recipe set
-2389	00000955	摄影灯（灯体）		攝影燈（燈具）	studio light (lamp)
-2390	00000956	露脸大立牌		大露臉立牌	big photo cutout board
-2391	00000957	贴纸（耿鬼）		貼紙（耿鬼）	Gengar sticker
-2392	00000958	贴纸（皮卡丘）		貼紙（皮卡丘）	Pikachu sticker
-2393	00000959	贴纸（可达鸭）		貼紙（可達鴨）	Psyduck sticker
-2394	0000095A	贴纸（呆呆兽）		貼紙（呆呆獸）	Slowpoke sticker
-2395	0000095B	贴纸（喵喵）		貼紙（喵喵）	Meowth sticker
-2396	0000095C	贴纸（多边兽）		貼紙（多邊獸）	Porygon sticker
-2397	0000095D	贴纸（爱心）		貼紙（愛心）	heart sticker
-2398	0000095E	贴纸（小星星）		貼紙（小星星）	star sticker
-2399	0000095F	贴纸（亮晶晶）		貼紙（亮晶晶）	sparkle sticker
+2389	00000955	摄影灯（灯体）	攝影燈（燈具）	攝影燈（燈具）	studio light (lamp)
+2390	00000956	露脸大立牌	大露臉立牌	大露臉立牌	big photo cutout board
+2391	00000957	贴纸（耿鬼）	貼紙（耿鬼）	貼紙（耿鬼）	Gengar sticker
+2392	00000958	贴纸（皮卡丘）	貼紙（皮卡丘）	貼紙（皮卡丘）	Pikachu sticker
+2393	00000959	贴纸（可达鸭）	貼紙（可達鴨）	貼紙（可達鴨）	Psyduck sticker
+2394	0000095A	贴纸（呆呆兽）	貼紙（呆呆獸）	貼紙（呆呆獸）	Slowpoke sticker
+2395	0000095B	贴纸（喵喵）	貼紙（喵喵）	貼紙（喵喵）	Meowth sticker
+2396	0000095C	贴纸（多边兽）	貼紙（多邊獸）	貼紙（多邊獸）	Porygon sticker
+2397	0000095D	贴纸（爱心）	貼紙（愛心）	貼紙（愛心）	heart sticker
+2398	0000095E	贴纸（小星星）	貼紙（小星星）	貼紙（小星星）	star sticker
+2399	0000095F	贴纸（亮晶晶）	貼紙（亮晶晶）	貼紙（亮晶晶）	sparkle sticker
 2400	00000960				
 2401	00000961				
 2402	00000962				
@@ -2451,14 +2451,14 @@
 2449	00000991	红色削岩	紅色削岩	紅色削岩	carved red rock
 2450	00000992	白色削岩	白色削岩	白色削岩	carved white rock
 2451	00000993	房屋隔板（大）	房間隔板（大）	房間隔板（大）	house partition (big)
-2452	00000994	贴纸（疑问号）		貼紙（問號）	question mark sticker
-2453	00000995	贴纸（惊叹号）		貼紙（驚嘆號）	exclamation mark sticker
-2454	00000996	贴纸（花朵）		貼紙（花朵）	flower sticker
-2455	00000997	贴纸（飘飘球）		貼紙（飄飄球）	Drifloon sticker
-2456	00000998	贴纸（破坏光线）		貼紙（破壞光線）	Hyper Beam sticker
+2452	00000994	贴纸（疑问号）	貼紙（問號）	貼紙（問號）	question mark sticker
+2453	00000995	贴纸（惊叹号）	貼紙（驚嘆號）	貼紙（驚嘆號）	exclamation mark sticker
+2454	00000996	贴纸（花朵）	貼紙（花朵）	貼紙（花朵）	flower sticker
+2455	00000997	贴纸（飘飘球）	貼紙（飄飄球）	貼紙（飄飄球）	Drifloon sticker
+2456	00000998	贴纸（破坏光线）	貼紙（破壞光線）	貼紙（破壞光線）	Hyper Beam sticker
 2457	00000999				
-2458	0000099A	地点标记（大）		位置指定標記（大）	position marker (large)
-2459	0000099B	地点标记		位置指定標記	position marker
+2458	0000099A	地点标记（大）	位置指定標記（大）	位置指定標記（大）	position marker (large)
+2459	0000099B	地点标记	位置指定標記	位置指定標記	position marker
 2460	0000099C				
 2461	0000099D				
 2462	0000099E				
@@ -2481,25 +2481,25 @@
 2479	000009AF				
 2480	000009B0				
 2481	000009B1				
-2482	000009B2	爱心装饰灯		愛心裝飾燈	luminous heart
-2483	000009B3	超靓气球		超吸睛氣球	super spectacular balloons
-2484	000009B4	被子		棉被	futon
-2485	000009B5	迷人的花		嬌美的花	lovely flowers
-2486	000009B6	迷人的花		嬌美的花	lovely flowers
-2487	000009B7	迷人的花		嬌美的花	lovely flowers
-2488	000009B8	迷人的花		嬌美的花	lovely flowers
-2489	000009B9	迷人的花		嬌美的花	lovely flowers
-2490	000009BA	迷人的花的种子		嬌美的花的種子	lovely flower seeds
-2491	000009BB	迷人的花的种子		嬌美的花的種子	lovely flower seeds
-2492	000009BC	迷人的花的种子		嬌美的花的種子	lovely flower seeds
-2493	000009BD	迷人的花的种子		嬌美的花的種子	lovely flower seeds
-2494	000009BE	迷人的花的种子		嬌美的花的種子	lovely flower seeds
+2482	000009B2	爱心装饰灯	愛心裝飾燈	愛心裝飾燈	luminous heart
+2483	000009B3	超靓气球	超吸睛氣球	超吸睛氣球	super spectacular balloons
+2484	000009B4	被子	棉被	棉被	futon
+2485	000009B5	迷人的花	嬌美的花	嬌美的花	lovely flowers
+2486	000009B6	迷人的花	嬌美的花	嬌美的花	lovely flowers
+2487	000009B7	迷人的花	嬌美的花	嬌美的花	lovely flowers
+2488	000009B8	迷人的花	嬌美的花	嬌美的花	lovely flowers
+2489	000009B9	迷人的花	嬌美的花	嬌美的花	lovely flowers
+2490	000009BA	迷人的花的种子	嬌美的花的種子	嬌美的花的種子	lovely flower seeds
+2491	000009BB	迷人的花的种子	嬌美的花的種子	嬌美的花的種子	lovely flower seeds
+2492	000009BC	迷人的花的种子	嬌美的花的種子	嬌美的花的種子	lovely flower seeds
+2493	000009BD	迷人的花的种子	嬌美的花的種子	嬌美的花的種子	lovely flower seeds
+2494	000009BE	迷人的花的种子	嬌美的花的種子	嬌美的花的種子	lovely flower seeds
 2495	000009BF				
 2496	000009C0				
-2497	000009C1	巴大蝶玩偶		巴大蝶玩偶	Butterfree doll
-2498	000009C2	玩具火车		玩具電車	toy train set
-2499	000009C3	叭噗喇叭		叭噗喇叭	squeezy horn
-2500	000009C4	软绵绵骰子		軟綿綿骰子	soft dice
+2497	000009C1	巴大蝶玩偶	巴大蝶玩偶	巴大蝶玩偶	Butterfree doll
+2498	000009C2	玩具火车	玩具電車	玩具電車	toy train set
+2499	000009C3	叭噗喇叭	叭噗喇叭	叭噗喇叭	squeezy horn
+2500	000009C4	软绵绵骰子	軟綿綿骰子	軟綿綿骰子	soft dice
 2501	000009C5	大葱鸭的礼物	大蔥鴨的禮物	大蔥鴨的禮物	Farfetch’d’s gift
 2502	000009C6	卡拉卡拉的礼物	卡拉卡拉的禮物	卡拉卡拉的禮物	Cubone’s gift
 2503	000009C7	嘎啦嘎啦的礼物	嘎啦嘎啦的禮物	嘎啦嘎啦的禮物	Marowak’s gift
@@ -2537,18 +2537,18 @@
 2535	000009E7	破破烂烂的金属	破破爛爛的金屬	破破爛爛的金屬	metal debris
 2536	000009E8	断裂的木架子	斷裂的木架子	斷裂的木架子	broken timber
 2537	000009E9				
-2538	000009EA	挂衣架		掛衣架	clothing rack
+2538	000009EA	挂衣架	掛衣架	掛衣架	clothing rack
 2539	000009EB				
 2540	000009EC				
 2541	000009ED				
 2542	000009EE				
 2543	000009EF				
 2544	000009F0				
-2545	000009F1	壁挂架		壁掛架	wall-mounted shelf
+2545	000009F1	壁挂架	壁掛架	壁掛架	wall-mounted shelf
 2546	000009F2	石头碎片	石頭碎片	石頭碎片	stone fragments
-2547	000009F3	摄影灯（三脚架）		攝影燈（燈腳）	studio light (tripod)
-2548	000009F4	摄影灯（立柱）		攝影燈（支柱）	studio light (pole)
-2549	000009F5	摄影灯（灯体）		攝影燈（燈具）	studio light (lamp)
+2547	000009F3	摄影灯（三脚架）	攝影燈（燈腳）	攝影燈（燈腳）	studio light (tripod)
+2548	000009F4	摄影灯（立柱）	攝影燈（支柱）	攝影燈（支柱）	studio light (pole)
+2549	000009F5	摄影灯（灯体）	攝影燈（燈具）	攝影燈（燈具）	studio light (lamp)
 2550	000009F6				
 2551	000009F7	草地的花	草地的花	草地的花	wildflowers
 2552	000009F8	草地的花	草地的花	草地的花	wildflowers
@@ -2577,7 +2577,7 @@
 2575	00000A0F	活力花篱	活力花籬	活力花籬	healthy hedge
 2576	00000A10	活力花篱	活力花籬	活力花籬	healthy hedge
 2577	00000A11	活力花篱	活力花籬	活力花籬	healthy hedge
-2578	00000A12	地点标记（大）		位置指定標記（大）	position marker (large)
+2578	00000A12	地点标记（大）	位置指定標記（大）	位置指定標記（大）	position marker (large)
 2579	00000A13				
 2580	00000A14	精灵球摆件	精靈球擺飾	精靈球擺飾	decorative Poké Ball
 2581	00000A15	超级球摆件	超級球擺飾	超級球擺飾	decorative Great Ball
@@ -2594,11 +2594,11 @@
 2592	00000A20	多彩珊瑚花纹	色彩繽紛珊瑚花紋	色彩繽紛珊瑚花紋	colorful corals print
 2593	00000A21	满满百变怪花纹	滿滿百變怪花紋	滿滿百變怪花紋	dynamic Ditto print
 2594	00000A22	扇形百变怪花纹	扇形百變怪花紋	扇形百變怪花紋	fanned-out Ditto print
-2595	00000A23	♪凯那市		♪凱那市	♪ Slateport City
-2596	00000A24	♪家缘市（白天）		♪家緣市（白天）	♪ Hearthome City (Day)
-2597	00000A25	♪华丽大赛会场		♪華麗大賽會場	♪ Contest Hall
-2598	00000A26	♪在宝可梦好莱坞拍摄中！		♪在寶可夢好萊塢拍攝中！	♪ Filming Underway at Pokéstar Studios!
-2599	00000A27	♪包厢沙龙		♪包廂沙龍	♪ Coiffure Clips
+2595	00000A23	♪凯那市	♪凱那市	♪凱那市	♪ Slateport City
+2596	00000A24	♪家缘市（白天）	♪家緣市（白天）	♪家緣市（白天）	♪ Hearthome City (Day)
+2597	00000A25	♪华丽大赛会场	♪華麗大賽會場	♪華麗大賽會場	♪ Contest Hall
+2598	00000A26	♪在宝可梦好莱坞拍摄中！	♪在寶可夢好萊塢拍攝中！	♪在寶可夢好萊塢拍攝中！	♪ Filming Underway at Pokéstar Studios!
+2599	00000A27	♪包厢沙龙	♪包廂沙龍	♪包廂沙龍	♪ Coiffure Clips
 2600	00000A28	荒野的宝可梦中心	荒野的寶可夢中心	荒野的寶可夢中心	Wasteland Pokémon Center
 2601	00000A29	山地的宝可梦中心	山地的寶可夢中心	山地的寶可夢中心	Ridge Pokémon Center
 2602	00000A2A	海边的宝可梦中心	海邊的寶可夢中心	海邊的寶可夢中心	Beach Pokémon Center
@@ -2639,26 +2639,26 @@
 2637	00000A4D				
 2638	00000A4E				
 2639	00000A4F				
-2640	00000A50	甜点床		甜點床鋪	sweet bed
-2641	00000A51	甜点沙发		甜點沙發	sweet sofa
-2642	00000A52	甜点灯		甜點燈	sweet light
-2643	00000A53	甜点凳子		甜點凳子	sweet seat
-2644	00000A54	甜点桌子		甜點桌子	sweet table
-2645	00000A55	壁挂照片		壁掛照片	wall photo display
-2646	00000A56	靓丽大遗失物		吸睛大遺失物	large lost stylish relic
-2647	00000A57	饰品盒		飾品盒	accessory case
-2648	00000A58	拍摄舞台A		拍攝舞台Ａ	snapshot stage A
-2649	00000A59	饮水古月鸟		飲水古月鳥	dippy Cramorant
-2650	00000A5A	蚊香蝌蚪薰香		蚊香蝌蚪薰香	Poliwag incense
-2651	00000A5B	土台龟盆栽		土台龜盆栽	Torterra bonsai
-2652	00000A5C	书包		書包	school handbag
-2653	00000A5D	宝可尾草		寶可尾草	Poké Toy
-2654	00000A5E	魔法盒子		魔法盒子	magic box
-2655	00000A5F	艺术气球		藝術氣球	balloon art
-2656	00000A60	复古电视		復古電視	retro television
-2657	00000A61	大窗帘（右）		大窗簾（右）	big curtain (right)
-2658	00000A62	大窗帘（左）		大窗簾（左）	big curtain (left)
-2659	00000A63	烟雾喷射机		煙霧噴射機	smoke machine
+2640	00000A50	甜点床	甜點床鋪	甜點床鋪	sweet bed
+2641	00000A51	甜点沙发	甜點沙發	甜點沙發	sweet sofa
+2642	00000A52	甜点灯	甜點燈	甜點燈	sweet light
+2643	00000A53	甜点凳子	甜點凳子	甜點凳子	sweet seat
+2644	00000A54	甜点桌子	甜點桌子	甜點桌子	sweet table
+2645	00000A55	壁挂照片	壁掛照片	壁掛照片	wall photo display
+2646	00000A56	靓丽大遗失物	吸睛大遺失物	吸睛大遺失物	large lost stylish relic
+2647	00000A57	饰品盒	飾品盒	飾品盒	accessory case
+2648	00000A58	拍摄舞台A	拍攝舞台Ａ	拍攝舞台Ａ	snapshot stage A
+2649	00000A59	饮水古月鸟	飲水古月鳥	飲水古月鳥	dippy Cramorant
+2650	00000A5A	蚊香蝌蚪薰香	蚊香蝌蚪薰香	蚊香蝌蚪薰香	Poliwag incense
+2651	00000A5B	土台龟盆栽	土台龜盆栽	土台龜盆栽	Torterra bonsai
+2652	00000A5C	书包	書包	書包	school handbag
+2653	00000A5D	宝可尾草	寶可尾草	寶可尾草	Poké Toy
+2654	00000A5E	魔法盒子	魔法盒子	魔法盒子	magic box
+2655	00000A5F	艺术气球	藝術氣球	藝術氣球	balloon art
+2656	00000A60	复古电视	復古電視	復古電視	retro television
+2657	00000A61	大窗帘（右）	大窗簾（右）	大窗簾（右）	big curtain (right)
+2658	00000A62	大窗帘（左）	大窗簾（左）	大窗簾（左）	big curtain (left)
+2659	00000A63	烟雾喷射机	煙霧噴射機	煙霧噴射機	smoke machine
 2660	00000A64	石头砖	石磚	石磚	stone tiling
 2661	00000A65	木墙	木牆	木牆	wooden wall
 2662	00000A66	时髦石地板	時尚石頭地磚	時尚石頭地磚	stylish stone flooring
@@ -2742,16 +2742,16 @@
 2740	00000AB4	星星花纹	星星花紋	星星花紋	star print
 2741	00000AB5	咖喱花纹	咖哩花紋	咖哩花紋	curry print
 2742	00000AB6	变身百变怪花纹	變身百變怪花紋	變身百變怪花紋	Ditto transform print
-2743	00000AB7	圆环墙饰		圓環壁飾	paper-chain wall decoration
-2744	00000AB8	三角钢琴		平台鋼琴	grand piano
-2745	00000AB9	带架隔断		帶架隔板	partition shelves
-2746	00000ABA	隔断		隔板	partition
-2747	00000ABB	平叠衬衫		平疊襯衫	shirt stack
-2748	00000ABC	地点标记		位置指定標記	position marker
-2749	00000ABD	爱心装饰灯		愛心裝飾燈	luminous heart
-2750	00000ABE	超靓气球		超吸睛氣球	super spectacular balloons
-2751	00000ABF	被子		棉被	futon
-2752	00000AC0	玩具火车		玩具電車	toy train set
+2743	00000AB7	圆环墙饰	圓環壁飾	圓環壁飾	paper-chain wall decoration
+2744	00000AB8	三角钢琴	平台鋼琴	平台鋼琴	grand piano
+2745	00000AB9	带架隔断	帶架隔板	帶架隔板	partition shelves
+2746	00000ABA	隔断	隔板	隔板	partition
+2747	00000ABB	平叠衬衫	平疊襯衫	平疊襯衫	shirt stack
+2748	00000ABC	地点标记	位置指定標記	位置指定標記	position marker
+2749	00000ABD	爱心装饰灯	愛心裝飾燈	愛心裝飾燈	luminous heart
+2750	00000ABE	超靓气球	超吸睛氣球	超吸睛氣球	super spectacular balloons
+2751	00000ABF	被子	棉被	棉被	futon
+2752	00000AC0	玩具火车	玩具電車	玩具電車	toy train set
 2753	00000AC1	海报（气球）	海報（氣球）	海報（氣球）	balloon poster
 2754	00000AC2	海报（月光）	海報（月光）	海報（月光）	moonlight poster
 2755	00000AC3	海报（饮料）	海報（飲料）	海報（飲料）	drink poster
@@ -2793,13 +2793,13 @@
 2791	00000AE7	宝可梦中心的墙（中）	寶可夢中心的牆（中）	寶可夢中心的牆（中）	Pokémon Center wall (middle)
 2792	00000AE8	宝可梦中心的墙（下）	寶可夢中心的牆（下）	寶可夢中心的牆（下）	Pokémon Center wall (lower)
 2793	00000AE9	探宝器	探寶器	探寶器	Dowsing Machine
-2794	00000AEA	叭噗喇叭		叭噗喇叭	squeezy horn
-2795	00000AEB	软绵绵骰子		軟綿綿骰子	soft dice
-2796	00000AEC	壁挂照片		壁掛照片	wall photo display
-2797	00000AED	饰品盒		飾品盒	accessory case
-2798	00000AEE	霓虹潮流花纹		霓虹新潮花紋	neon pop print
-2799	00000AEF	书包		書包	school handbag
-2800	00000AF0	宝可尾草		寶可尾草	Poké Toy
+2794	00000AEA	叭噗喇叭	叭噗喇叭	叭噗喇叭	squeezy horn
+2795	00000AEB	软绵绵骰子	軟綿綿骰子	軟綿綿骰子	soft dice
+2796	00000AEC	壁挂照片	壁掛照片	壁掛照片	wall photo display
+2797	00000AED	饰品盒	飾品盒	飾品盒	accessory case
+2798	00000AEE	霓虹潮流花纹	霓虹新潮花紋	霓虹新潮花紋	neon pop print
+2799	00000AEF	书包	書包	書包	school handbag
+2800	00000AF0	宝可尾草	寶可尾草	寶可尾草	Poké Toy
 2801	00000AF1	彩色气球（白）	彩色氣球（白）	彩色氣球（白）	paint balloon (white)
 2802	00000AF2	彩色气球（红）	彩色氣球（紅）	彩色氣球（紅）	paint balloon (red)
 2803	00000AF3	彩色气球（黄）	彩色氣球（黃）	彩色氣球（黃）	paint balloon (yellow)
@@ -2906,11 +2906,11 @@
 2904	00000B58	沙子小家套组	沙子小家套組	沙子小家套組	sand cottage kit
 2905	00000B59	沙子气派套组	沙子的氣派套組	沙子的氣派套組	sand house kit
 2906	00000B5A	海边的宝可梦中心套组	海邊的寶可夢中心套組	海邊的寶可夢中心套組	Beach Pokémon Center kit
-2907	00000B5B	魔法盒子		魔法盒子	magic box
+2907	00000B5B	魔法盒子	魔法盒子	魔法盒子	magic box
 2908	00000B5C	风力发电套组	風力發電套組	風力發電套組	windmill kit
 2909	00000B5D	水力发电套组	水力發電套組	水力發電套組	waterwheel kit
 2910	00000B5E	火力发电套组	火力發電套組	火力發電套組	furnace kit
-2911	00000B5F	艺术气球		藝術氣球	balloon art
+2911	00000B5F	艺术气球	藝術氣球	藝術氣球	balloon art
 2912	00000B60	皮卡丘喷泉套组	皮卡丘噴水池套組	皮卡丘噴水池套組	Pikachu fountain kit
 2913	00000B61				
 2914	00000B62				
@@ -2923,11 +2923,11 @@
 2921	00000B69	都会小屋套组	都會小屋套組	都會小屋套組	city hut kit
 2922	00000B6A	都会小家套组	都會小家套組	都會小家套組	city cottage kit
 2923	00000B6B	都会气派套组	都會的氣派套組	都會的氣派套組	city house kit
-2924	00000B6C	复古电视		復古電視	retro television
+2924	00000B6C	复古电视	復古電視	復古電視	retro television
 2925	00000B6D	疗愈公园套组	療癒公園套組	療癒公園套組	relaxing park kit
 2926	00000B6E	粉红色小家套组	粉紅色小家套組	粉紅色小家套組	pink cottage kit
-2927	00000B6F	大窗帘（右）		大窗簾（右）	big curtain (right)
-2928	00000B70	大窗帘（左）		大窗簾（左）	big curtain (left)
+2927	00000B6F	大窗帘（右）	大窗簾（右）	大窗簾（右）	big curtain (right)
+2928	00000B70	大窗帘（左）	大窗簾（左）	大窗簾（左）	big curtain (left)
 2929	00000B71	空岛大楼2F套组	空島大樓2F套組	空島大樓2F套組	skyland building kit (2F)
 2930	00000B72	空岛大楼3F套组	空島大樓3F套組	空島大樓3F套組	skyland building kit (3F)
 2931	00000B73	空岛大楼4F套组	空島大樓4F套組	空島大樓4F套組	skyland building kit (4F)
@@ -2944,9 +2944,9 @@
 2942	00000B7E	谜之壁画套组	謎之壁畫套組	謎之壁畫套組	mysterious mural kit
 2943	00000B7F	充电站套组	充電站套組	充電站套組	charging station kit
 2944	00000B80	橙色小屋套组	橙色小屋套組	橙色小屋套組	orange hut kit
-2945	00000B81	烟雾喷射机		煙霧噴射機	smoke machine
-2946	00000B82	圆环墙饰		圓環壁飾	paper-chain wall decoration
-2947	00000B83	三角钢琴		平台鋼琴	grand piano
+2945	00000B81	烟雾喷射机	煙霧噴射機	煙霧噴射機	smoke machine
+2946	00000B82	圆环墙饰	圓環壁飾	圓環壁飾	paper-chain wall decoration
+2947	00000B83	三角钢琴	平台鋼琴	平台鋼琴	grand piano
 2948	00000B84				
 2949	00000B85				
 2950	00000B86				
@@ -2993,13 +2993,13 @@
 2991	00000BAF				
 2992	00000BB0				
 2993	00000BB1				
-2994	00000BB2	带架隔断		帶架隔板	partition shelves
-2995	00000BB3	隔断		隔板	partition
-2996	00000BB4	平叠衬衫		平疊襯衫	shirt stack
+2994	00000BB2	带架隔断	帶架隔板	帶架隔板	partition shelves
+2995	00000BB3	隔断	隔板	隔板	partition
+2996	00000BB4	平叠衬衫	平疊襯衫	平疊襯衫	shirt stack
 2997	00000BB5				
-2998	00000BB6	甜甜蜜		甜甜蜜	honey
-2999	00000BB7	淡彩爱心花纹		粉彩愛心花紋	pastel heart print
-3000	00000BB8	爱心花纹		愛心花紋	heart print
+2998	00000BB6	甜甜蜜	甜甜蜜	甜甜蜜	honey
+2999	00000BB7	淡彩爱心花纹	粉彩愛心花紋	粉彩愛心花紋	pastel heart print
+3000	00000BB8	爱心花纹	愛心花紋	愛心花紋	heart print
 3001	00000BB9	木纹绵绵柱	木紋綿綿柱	木紋綿綿柱	puffy-tree pillar
 3002	00000BBA	草皮地板	草皮地板	草皮地板	grass flooring
 3003	00000BBB	木墙（浅）	木牆（淺）	木牆（淺）	light wooden wall
@@ -3012,7 +3012,7 @@
 3010	00000BC2	时髦黄金墙	時尚黃金牆	時尚黃金牆	stylish gold wall
 3011	00000BC3	星空墙	星空牆	星空牆	starry-sky wall
 3012	00000BC4	水晶墙	水晶牆	水晶牆	crystal wall
-3013	00000BC5	火箭队花纹		火箭隊花紋	Team Rocket print
+3013	00000BC5	火箭队花纹	火箭隊花紋	火箭隊花紋	Team Rocket print
 3014	00000BC6	铁墙	鐵牆	鐵牆	iron wall
 3015	00000BC7	时髦铁墙	時尚鐵牆	時尚鐵牆	stylish iron wall
 3016	00000BC8	青铜墙	青銅牆	青銅牆	bronze wall
@@ -3230,7 +3230,7 @@
 3228	00000C9C	火炬	火炬	火炬	torch
 3229	00000C9D	蘑菇路灯	蘑菇路燈	蘑菇路燈	mushroom streetlight
 3230	00000C9E	风车	風車	風車	pinwheels
-3231	00000C9F	圆木跷跷板		圓木蹺蹺板	log seesaw
+3231	00000C9F	圆木跷跷板	圓木蹺蹺板	圓木蹺蹺板	log seesaw
 3232	00000CA0				
 3233	00000CA1	牌子	牌子	牌子	sign
 3234	00000CA2	木梯子	木梯子	木梯子	wooden ladder
@@ -3395,7 +3395,7 @@
 3393	00000D41	工业风椅子	工業風椅子	工業風椅子	industrial chair
 3394	00000D42	工业风长椅	工業風長椅	工業風長椅	industrial bench
 3395	00000D43	工业风桌子	工業風桌子	工業風桌子	industrial desk
-3396	00000D44	工业风架子		工業風櫃子	industrial shelf
+3396	00000D44	工业风架子	工業風櫃子	工業風櫃子	industrial shelf
 3397	00000D45	办公室椅子	辦公室的椅子	辦公室的椅子	office chair
 3398	00000D46	办公桌	辦公桌	辦公桌	office desk
 3399	00000D47	办公室收纳柜	辦公室的收納櫃	辦公室的收納櫃	office cabinet
@@ -3573,21 +3573,21 @@
 3571	00000DF3				
 3572	00000DF4				
 3573	00000DF5				
-3574	00000DF6	方形百变怪花纹		方形百變怪花紋	square Ditto print
-3575	00000DF7	童话天空花纹		夢幻天空花紋	fairy-tale sky print
-3576	00000DF8	酷豹花纹		酷豹花紋	Liepard print
-3577	00000DF9	糖饰花纹		糖飾花紋	Sweets print
-3578	00000DFA	霓虹潮流花纹		霓虹新潮花紋	neon pop print
-3579	00000DFB	淡彩爱心花纹		粉彩愛心花紋	pastel heart print
-3580	00000DFC	爱心花纹		愛心花紋	heart print
-3581	00000DFD	火箭队花纹		火箭隊花紋	Team Rocket print
-3582	00000DFE	方形百变怪花纹		方形百變怪花紋	square Ditto print
-3583	00000DFF	童话天空花纹		夢幻天空花紋	fairy-tale sky print
-3584	00000E00	酷豹花纹		酷豹花紋	Liepard print
-3585	00000E01	糖饰花纹		糖飾花紋	Sweets print
-3586	00000E02	霓虹潮流花纹		霓虹新潮花紋	neon pop print
-3587	00000E03	贴纸（爱心）		貼紙（愛心）	heart sticker
-3588	00000E04	贴纸（小星星）		貼紙（小星星）	star sticker
+3574	00000DF6	方形百变怪花纹	方形百變怪花紋	方形百變怪花紋	square Ditto print
+3575	00000DF7	童话天空花纹	夢幻天空花紋	夢幻天空花紋	fairy-tale sky print
+3576	00000DF8	酷豹花纹	酷豹花紋	酷豹花紋	Liepard print
+3577	00000DF9	糖饰花纹	糖飾花紋	糖飾花紋	Sweets print
+3578	00000DFA	霓虹潮流花纹	霓虹新潮花紋	霓虹新潮花紋	neon pop print
+3579	00000DFB	淡彩爱心花纹	粉彩愛心花紋	粉彩愛心花紋	pastel heart print
+3580	00000DFC	爱心花纹	愛心花紋	愛心花紋	heart print
+3581	00000DFD	火箭队花纹	火箭隊花紋	火箭隊花紋	Team Rocket print
+3582	00000DFE	方形百变怪花纹	方形百變怪花紋	方形百變怪花紋	square Ditto print
+3583	00000DFF	童话天空花纹	夢幻天空花紋	夢幻天空花紋	fairy-tale sky print
+3584	00000E00	酷豹花纹	酷豹花紋	酷豹花紋	Liepard print
+3585	00000E01	糖饰花纹	糖飾花紋	糖飾花紋	Sweets print
+3586	00000E02	霓虹潮流花纹	霓虹新潮花紋	霓虹新潮花紋	neon pop print
+3587	00000E03	贴纸（爱心）	貼紙（愛心）	貼紙（愛心）	heart sticker
+3588	00000E04	贴纸（小星星）	貼紙（小星星）	貼紙（小星星）	star sticker
 3589	00000E05	流星台灯	流星檯燈	流星檯燈	meteor lamp
 3590	00000E06				
 3591	00000E07				
@@ -3790,13 +3790,13 @@
 3788	00000ECC	♪战斗！道馆馆主・1	♪戰鬥！道館館主：1	♪戰鬥！道館館主：1	♪ Battle! (Gym Leader) 1
 3789	00000ECD	♪祝庆村	♪祝慶村	♪祝慶村	♪ Jubilife Village
 3790	00000ECE	♪南区	♪南區	♪南區	♪ South Province
-3791	00000ECF	贴纸（亮晶晶）		貼紙（亮晶晶）	sparkle sticker
-3792	00000ED0	贴纸（疑问号）		貼紙（問號）	question mark sticker
-3793	00000ED1	贴纸（惊叹号）		貼紙（驚嘆號）	exclamation mark sticker
-3794	00000ED2	贴纸（花朵）		貼紙（花朵）	flower sticker
-3795	00000ED3	贴纸（破坏光线）		貼紙（破壞光線）	Hyper Beam sticker
-3796	00000ED4	贴纸（耿鬼）		貼紙（耿鬼）	Gengar sticker
-3797	00000ED5	贴纸（皮卡丘）		貼紙（皮卡丘）	Pikachu sticker
+3791	00000ECF	贴纸（亮晶晶）	貼紙（亮晶晶）	貼紙（亮晶晶）	sparkle sticker
+3792	00000ED0	贴纸（疑问号）	貼紙（問號）	貼紙（問號）	question mark sticker
+3793	00000ED1	贴纸（惊叹号）	貼紙（驚嘆號）	貼紙（驚嘆號）	exclamation mark sticker
+3794	00000ED2	贴纸（花朵）	貼紙（花朵）	貼紙（花朵）	flower sticker
+3795	00000ED3	贴纸（破坏光线）	貼紙（破壞光線）	貼紙（破壞光線）	Hyper Beam sticker
+3796	00000ED4	贴纸（耿鬼）	貼紙（耿鬼）	貼紙（耿鬼）	Gengar sticker
+3797	00000ED5	贴纸（皮卡丘）	貼紙（皮卡丘）	貼紙（皮卡丘）	Pikachu sticker
 3798	00000ED6	♪学院	♪學院	♪學院	♪ The Academy
 3799	00000ED7	♪第零区	♪第零區	♪第零區	♪ Area Zero
 3800	00000ED8	♪战斗！道馆馆主・2	♪戰鬥！道館館主：2	♪戰鬥！道館館主：2	♪ Battle! (Gym Leader) 2
@@ -3949,16 +3949,16 @@
 3947	00000F6B	标靶	標靶	標靶	Ring Target
 3948	00000F6C	清净坠饰	清淨墜飾	清淨墜飾	Clear Amulet
 3949	00000F6D	对焦镜	對焦鏡	對焦鏡	Zoom Lens
-3950	00000F6E	贴纸（可达鸭）		貼紙（可達鴨）	Psyduck sticker
-3951	00000F6F	贴纸（呆呆兽）		貼紙（呆呆獸）	Slowpoke sticker
-3952	00000F70	贴纸（喵喵）		貼紙（喵喵）	Meowth sticker
-3953	00000F71	贴纸（多边兽）		貼紙（多邊獸）	Porygon sticker
-3954	00000F72	贴纸（飘飘球）		貼紙（飄飄球）	Drifloon sticker
-3955	00000F73	大窗帘的材料单套组		大窗簾的材料單套組	big curtain recipe set
-3956	00000F74	摄影灯的材料单套组		攝影燈的材料單套組	studio light recipe set
-3957	00000F75	隔断的材料单套组		隔板的材料單套組	partition recipe set
-3958	00000F76	地点标记的材料单套组		位置指定標記的材料單套組	position marker recipe set
-3959	00000F77	大窗帘（轨道）		大窗簾（軌道）	big curtain (rod)
+3950	00000F6E	贴纸（可达鸭）	貼紙（可達鴨）	貼紙（可達鴨）	Psyduck sticker
+3951	00000F6F	贴纸（呆呆兽）	貼紙（呆呆獸）	貼紙（呆呆獸）	Slowpoke sticker
+3952	00000F70	贴纸（喵喵）	貼紙（喵喵）	貼紙（喵喵）	Meowth sticker
+3953	00000F71	贴纸（多边兽）	貼紙（多邊獸）	貼紙（多邊獸）	Porygon sticker
+3954	00000F72	贴纸（飘飘球）	貼紙（飄飄球）	貼紙（飄飄球）	Drifloon sticker
+3955	00000F73	大窗帘的材料单套组	大窗簾的材料單套組	大窗簾的材料單套組	big curtain recipe set
+3956	00000F74	摄影灯的材料单套组	攝影燈的材料單套組	攝影燈的材料單套組	studio light recipe set
+3957	00000F75	隔断的材料单套组	隔板的材料單套組	隔板的材料單套組	partition recipe set
+3958	00000F76	地点标记的材料单套组	位置指定標記的材料單套組	位置指定標記的材料單套組	position marker recipe set
+3959	00000F77	大窗帘（轨道）	大窗簾（軌道）	大窗簾（軌道）	big curtain (rod)
 3960	00000F78	灰灰徽章	灰灰徽章	灰灰徽章	Bouldery Badge
 3961	00000F79	蓝蓝徽章	藍藍徽章	藍藍徽章	Cascade-like Badge
 3962	00000F7A	橙橙徽章	橙橙徽章	橙橙徽章	Thunderish Badge
@@ -3967,12 +3967,12 @@
 3965	00000F7D	金金徽章	金金徽章	金金徽章	Marshy Badge
 3966	00000F7E	红深徽章	紅深徽章	紅深徽章	Volcanoey Badge
 3967	00000F7F	绿绿徽章	綠綠徽章	綠綠徽章	“Earth” Badge
-3968	00000F80	简约窗帘（轨道）		簡約窗簾（軌道）	simple curtain (rod)
-3969	00000F81	物品搜索补丁		物品搜尋補丁	item-search upgrade
+3968	00000F80	简约窗帘（轨道）	簡約窗簾（軌道）	簡約窗簾（軌道）	simple curtain (rod)
+3969	00000F81	物品搜索补丁	物品搜尋補丁	物品搜尋補丁	item-search upgrade
 3970	00000F82				
-3971	00000F83	拍摄舞台A		拍攝舞台Ａ	snapshot stage A
-3972	00000F84	大窗帘（轨道）		大窗簾（軌道）	big curtain (rod)
-3973	00000F85	简约窗帘（轨道）		簡約窗簾（軌道）	simple curtain (rod)
+3971	00000F83	拍摄舞台A	拍攝舞台Ａ	拍攝舞台Ａ	snapshot stage A
+3972	00000F84	大窗帘（轨道）	大窗簾（軌道）	大窗簾（軌道）	big curtain (rod)
+3973	00000F85	简约窗帘（轨道）	簡約窗簾（軌道）	簡約窗簾（軌道）	simple curtain (rod)
 3974	00000F86				
 3975	00000F87				
 3976	00000F88	PP提升剂	PP提升劑	PP提升劑	PP Up
@@ -4125,7 +4125,7 @@
 4123	0000101B	大钢蛇的礼物	大鋼蛇的禮物	大鋼蛇的禮物	Steelix’s gift
 4124	0000101C	巨钳螳螂的礼物	巨鉗螳螂的禮物	巨鉗螳螂的禮物	Scizor’s gift
 4125	0000101D	赫拉克罗斯的礼物	赫拉克羅斯的禮物	赫拉克羅斯的禮物	Heracross’s gift
-4126	0000101E	信使鸟的礼物		信使鳥的禮物	Delibird’s gift
+4126	0000101E	信使鸟的礼物	信使鳥的禮物	信使鳥的禮物	Delibird’s gift
 4127	0000101F	多边兽２型的礼物	多邊獸Ⅱ的禮物	多邊獸Ⅱ的禮物	Porygon2’s gift
 4128	00001020	无畏小子的礼物	無畏小子的禮物	無畏小子的禮物	Tyrogue’s gift
 4129	00001021	战舞郎的礼物	戰舞郎的禮物	戰舞郎的禮物	Hitmontop’s gift
@@ -4674,35 +4674,35 @@
 4672	00001240				
 4673	00001241				
 4674	00001242				
-4675	00001243	《月刊超级训练TV》10号		《月刊超級訓練TV》10號	Super Training TV Monthly #10
-4676	00001244	《漫步密阿雷》vol.35		《漫步密阿雷》vol.35	Walk Around Lumiose (Vol. 35)
-4677	00001245	《生活艺术工坊》vol.14		《生活藝術工坊》vol.14	Lifestyle Studio (Vol. 14)
-4678	00001246	《小巷独家》7月号		《小巷獨家》7月號	Back-Alley Scoop (July Issue)
-4679	00001247	《宝可周报》237号		《寶可週報》237號	PokéWeek (Issue 237)
-4680	00001248	《关都风格》4月号		《關都風格》4月號	Kanto Style (April Issue)
-4681	00001249	《帕底亚时尚》vol.20		《帕底亞時尚》vol.20	Paldea Style (Vol. 20)
-4682	0000124A	《月刊沸腾》5月号		《月刊沸騰》5月號	Voltage Monthly (May Issue)
-4683	0000124B	《月刊道馆馆主》增刊号		《月刊道館館主》增刊號	Gym Leader Monthly (Spec. Issue)
+4675	00001243	《月刊超级训练TV》10号	《月刊超級訓練TV》10號	《月刊超級訓練TV》10號	Super Training TV Monthly #10
+4676	00001244	《漫步密阿雷》vol.35	《漫步密阿雷》vol.35	《漫步密阿雷》vol.35	Walk Around Lumiose (Vol. 35)
+4677	00001245	《生活艺术工坊》vol.14	《生活藝術工坊》vol.14	《生活藝術工坊》vol.14	Lifestyle Studio (Vol. 14)
+4678	00001246	《小巷独家》7月号	《小巷獨家》7月號	《小巷獨家》7月號	Back-Alley Scoop (July Issue)
+4679	00001247	《宝可周报》237号	《寶可週報》237號	《寶可週報》237號	PokéWeek (Issue 237)
+4680	00001248	《关都风格》4月号	《關都風格》4月號	《關都風格》4月號	Kanto Style (April Issue)
+4681	00001249	《帕底亚时尚》vol.20	《帕底亞時尚》vol.20	《帕底亞時尚》vol.20	Paldea Style (Vol. 20)
+4682	0000124A	《月刊沸腾》5月号	《月刊沸騰》5月號	《月刊沸騰》5月號	Voltage Monthly (May Issue)
+4683	0000124B	《月刊道馆馆主》增刊号	《月刊道館館主》增刊號	《月刊道館館主》增刊號	Gym Leader Monthly (Spec. Issue)
 4684	0000124C				
-4685	0000124D	大家的解压妙方		大家的解壓妙方	Your Stress Relief Methods
-4686	0000124E	飘飘球与我		飄飄球與我	Drifloon and Me
-4687	0000124F	招募乐队成员		招募樂團成員	Band Members Wanted
-4688	00001250	宝可一解　Q.53		寶可一解　Q.53	PokéQuiz! Question 53
-4689	00001251	家缘市新闻		家緣市新聞	Hearthome News
-4690	00001252	亚美的日记		亞美的日記	Tara’s diary
-4691	00001253	宝可梦记录本		寶可夢紀錄本	Pokémon notes
-4692	00001254	职场新人日记		職場新人日記	New employee’s diary
-4693	00001255	超准！心理测试		超準！心理測驗	Super Accurate Personality Test!
-4694	00001256	10月1日电视节目表		10月1日電視節目表	TV Schedule: October 1
-4695	00001257	人气组合特辑		人氣組合特輯	Popular Duo (Feature Article)
-4696	00001258	笔记：新歌歌词		筆記：新歌歌詞	New song lyric ideas
-4697	00001259	传给隔壁桌！		傳給隔壁的！	Pass this on!
-4698	0000125A	远方某人的日记A		遠方某人的日記Ａ	Distant someone’s diary A
-4699	0000125B	远方某人的日记B		遠方某人的日記B	Distant someone’s diary B
-4700	0000125C	远方某人的日记C		遠方某人的日記C	Distant someone’s diary C
-4701	0000125D	远方某人的日记D		遠方某人的日記D	Distant someone’s diary D
-4702	0000125E	远方某人的日记E		遠方某人的日記E	Distant someone’s diary E
-4703	0000125F	拍摄舞台B		拍攝舞台Ｂ	snapshot stage B
+4685	0000124D	大家的解压妙方	大家的解壓妙方	大家的解壓妙方	Your Stress Relief Methods
+4686	0000124E	飘飘球与我	飄飄球與我	飄飄球與我	Drifloon and Me
+4687	0000124F	招募乐队成员	招募樂團成員	招募樂團成員	Band Members Wanted
+4688	00001250	宝可一解　Q.53	寶可一解　Q.53	寶可一解　Q.53	PokéQuiz! Question 53
+4689	00001251	家缘市新闻	家緣市新聞	家緣市新聞	Hearthome News
+4690	00001252	亚美的日记	亞美的日記	亞美的日記	Tara’s diary
+4691	00001253	宝可梦记录本	寶可夢紀錄本	寶可夢紀錄本	Pokémon notes
+4692	00001254	职场新人日记	職場新人日記	職場新人日記	New employee’s diary
+4693	00001255	超准！心理测试	超準！心理測驗	超準！心理測驗	Super Accurate Personality Test!
+4694	00001256	10月1日电视节目表	10月1日電視節目表	10月1日電視節目表	TV Schedule: October 1
+4695	00001257	人气组合特辑	人氣組合特輯	人氣組合特輯	Popular Duo (Feature Article)
+4696	00001258	笔记：新歌歌词	筆記：新歌歌詞	筆記：新歌歌詞	New song lyric ideas
+4697	00001259	传给隔壁桌！	傳給隔壁的！	傳給隔壁的！	Pass this on!
+4698	0000125A	远方某人的日记A	遠方某人的日記Ａ	遠方某人的日記Ａ	Distant someone’s diary A
+4699	0000125B	远方某人的日记B	遠方某人的日記B	遠方某人的日記B	Distant someone’s diary B
+4700	0000125C	远方某人的日记C	遠方某人的日記C	遠方某人的日記C	Distant someone’s diary C
+4701	0000125D	远方某人的日记D	遠方某人的日記D	遠方某人的日記D	Distant someone’s diary D
+4702	0000125E	远方某人的日记E	遠方某人的日記E	遠方某人的日記E	Distant someone’s diary E
+4703	0000125F	拍摄舞台B	拍攝舞台Ｂ	拍攝舞台Ｂ	snapshot stage B
 4704	00001260				
 4705	00001261				
 4706	00001262				
@@ -4753,8 +4753,8 @@
 4751	0000128F				
 4752	00001290				
 4753	00001291				
-4754	00001292	白色礼物盒		白色禮物盒	white gift box
-4755	00001293	红色礼物盒		紅色禮物盒	red gift box
+4754	00001292	白色礼物盒	白色禮物盒	白色禮物盒	white gift box
+4755	00001293	红色礼物盒	紅色禮物盒	紅色禮物盒	red gift box
 4756	00001294				
 4757	00001295				
 4758	00001296				
@@ -4774,11 +4774,11 @@
 4772	000012A4				
 4773	000012A5				
 4774	000012A6				
-4775	000012A7	淡彩爱心花纹		粉彩愛心花紋	pastel heart print
-4776	000012A8	爱心花纹		愛心花紋	heart print
-4777	000012A9	火箭队花纹		火箭隊花紋	Team Rocket print
-4778	000012AA	方形百变怪花纹		方形百變怪花紋	square Ditto print
-4779	000012AB	童话天空花纹		夢幻天空花紋	fairy-tale sky print
-4780	000012AC	酷豹花纹		酷豹花紋	Liepard print
-4781	000012AD	糖饰花纹		糖飾花紋	Sweets print
-4782	000012AE	霓虹潮流花纹		霓虹新潮花紋	neon pop print
+4775	000012A7	淡彩爱心花纹	粉彩愛心花紋	粉彩愛心花紋	pastel heart print
+4776	000012A8	爱心花纹	愛心花紋	愛心花紋	heart print
+4777	000012A9	火箭队花纹	火箭隊花紋	火箭隊花紋	Team Rocket print
+4778	000012AA	方形百变怪花纹	方形百變怪花紋	方形百變怪花紋	square Ditto print
+4779	000012AB	童话天空花纹	夢幻天空花紋	夢幻天空花紋	fairy-tale sky print
+4780	000012AC	酷豹花纹	酷豹花紋	酷豹花紋	Liepard print
+4781	000012AD	糖饰花纹	糖飾花紋	糖飾花紋	Sweets print
+4782	000012AE	霓虹潮流花纹	霓虹新潮花紋	霓虹新潮花紋	neon pop print
